@@ -66,7 +66,7 @@ Dary dla kościoła w dzienniku urzędowym. [13](https://www.digitale-sammlunge
 
 ### Wehner jeszcze tu jest
 
-W 1867 roku wśród właścicieli drobnych działek na granicy wsi i dworu był Friedrich Wehner. [16](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=47) Czy pochodził od tamtego smolarza, nie wiemy. Nazwisko i nazwa wsi nadal się jednak spotykały. Rok później było tu już 52 domy i 535 mieszkańców. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up)
+W 1867 roku wśród właścicieli drobnych działek na granicy wsi i dworu był Friedrich Wehner. [16](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=47) Czy pochodził od tamtego smolarza, nie wiemy. Nazwisko i nazwa wsi nadal się jednak spotykały. W grudniu tego samego roku wieś miała 518 mieszkańców, a cztery lata później 516, w 55 domach. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 Mniej więcej od 1858 roku działał też szynk. W 1900 roku wystawiono go na sprzedaż. Właściciel zmarł, a ogłoszenie zachwalało „dobry kawałek chleba”. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_089_260188)
 
@@ -242,7 +242,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1863** — Narzuta, haft i dwie świece. [13](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79)
 
-**1868** — 535 mieszkańców w 52 domach. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up)
+**1871** — 516 mieszkańców w 55 domach. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 **1883** — Jedna klasa, 176 dzieci. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48)
 
@@ -303,7 +303,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1818 | 183 | 25 domów. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
-| 1868 | 535 | Sama wieś, 52 domy. 507 ewangelików, 22 katolików, 6 innych. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) |
+| przed 1867 | 535 | Sama wieś, 52 domy. 507 ewangelików, 22 katolików, 6 innych. Druk z 1868 roku. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) |
+| 1867 | 518 | Sama wieś. W Thielengucie osobno 53 osoby. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 516 | Sama wieś, 55 domów. W Thielengucie osobno 37 osób. 493 ewangelików, 17 katolików, 6 Żydów. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 774 | 88 domów. 691 ewangelików, 68 katolików, 15 Żydów. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
 | 1895 | 817 | 90 domów. 732 ewangelików, 77 katolików, 8 Żydów. W samym Petershofie, dziś Cierniki, 116 osób. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) |
 | 1905 | 708 | 93 domy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
@@ -364,7 +366,7 @@ W niemieckich wykazach szukaj zestawu *Wehnershof, Kreis Schlochau*. Spotyka si
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy należeli do Czarnego, po niemiecku Hammerstein. Urząd stanu cywilnego był w Zanderbrück. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Przed budową kościoła, czyli przed 1818 rokiem, wieś należała do parafii w Drzonowie, po niemiecku Schönau. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -448,7 +450,7 @@ Międzybórz, bis 1945 Wehnershof, entstand aus einem Teerofen im königlichen W
 
 Särge und Gräber schmückte man hier mit Kränzen aus Eibe. [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
 
-Einwohner: 535 im Jahr 1868, 817 im Jahr 1895, 675 im Jahr 1910, 609 im Jahr 1939. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein)
+Einwohner: 516 im Jahr 1871, 817 im Jahr 1895, 675 im Jahr 1910, 609 im Jahr 1939. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein)
 
 Zur Familienforschung: 1910 evangelisches Kirchspiel Wehnershof, katholisches Kirchspiel Hammerstein, Standesamt Zanderbrück. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -645,7 +647,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 63. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802: Wenershof z oznaczeniem T.O. (Theerofen, piec smolny). Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+64. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486–487, nr 94 „Wehnershof”: 516 osób, 55 domów, 308 urodzonych na miejscu; w 1867 roku 518 osób. Thielengut, nr 92: 37 osób, w 1867 roku 53. — Odczyt ze skanu · XII 2026
+
+65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
