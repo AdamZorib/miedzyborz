@@ -311,6 +311,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 708 | 93 domy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 675 | 100 domów. 603 ewangelików, 69 katolików, 3 Żydów. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 695 | 623 ewangelików, 71 katolików. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
+| 1933 | 652 | Spis powszechny. Cała gmina. [65](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 609 | 174 gospodarstwa domowe. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) |
 | 2025 | 317 | Sama wieś, 31 grudnia. [62](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
 
@@ -366,7 +367,7 @@ W niemieckich wykazach szukaj zestawu *Wehnershof, Kreis Schlochau*. Spotyka si
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy należeli do Czarnego, po niemiecku Hammerstein. Urząd stanu cywilnego był w Zanderbrück. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Przed budową kościoła, czyli przed 1818 rokiem, wieś należała do parafii w Drzonowie, po niemiecku Schönau. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [66](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -650,7 +651,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 94 „Wehnershof”: 516 osób, 55 domów, 308 urodzonych na miejscu; w 1867 roku 518 osób. Thielengut, nr 92: 37 osób, w 1867 roku 53. — Odczyt ze skanu · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+65. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Wehnershof: 1925: 665, 1933: 652, 1939: 610. — Sprawdzono ze źródłem · XII 2026
+
+66. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
