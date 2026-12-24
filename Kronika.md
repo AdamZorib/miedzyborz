@@ -257,7 +257,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1818 | 183 | 25 domów. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
 | 1868 | 535 | Sama wieś, 52 domy. 507 ewangelików, 22 katolików. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) |
 | 1885 | 774 | 88 domów. 691 ewangelików, 68 katolików, 15 Żydów. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
-| 1895 | 817 | 90 domów. 732 ewangelików, 77 katolików, 8 Żydów. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1895 | 817 | 90 domów. 732 ewangelików, 77 katolików, 8 Żydów. W samym Petershofie, dziś Cierniki, 116 osób. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) |
 | 1905 | 708 | 93 domy. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 675 | 100 domów. 603 ewangelików, 69 katolików, 3 Żydów. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 695 | 623 ewangelików, 71 katolików. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
@@ -319,10 +319,6 @@ Dotknij punktu na mapie, aby poznać jego związek z Międzyborzem. Możesz prz
 ### Międzybórz (Wehnershof)
 
 Wieś na polanie, z trzech stron las. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
-
-### Cierniki (Petershof)
-
-W 1885 roku 11 mieszkańców, dziesięć lat później już 116. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
 ### Sporysz (Zanderbrück)
 
