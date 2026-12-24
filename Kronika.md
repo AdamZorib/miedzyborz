@@ -42,7 +42,7 @@ Ostatni wiersz tabeli w topografii Goldbecka: 12 dymów. [10](https://www.digit
 
 ### Wbrew pastorowi
 
-Wieś należała do parafii w [Drzonowie](https://adamzorib.github.io/drzonowo/), wtedy Schönau. To kilkanaście kilometrów w jedną stronę. Kilku gospodarzy umówiło się, że postawią własny. Pastor z Drzonowa protestował. Nie posłuchali. W 1818 roku stanął mały drewniany kościół, kryty papą, z wieżyczką i dwoma dzwonami. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Wieś miała wtedy 183 mieszkańców. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+Wieś należała do parafii w [Drzonowie](https://adamzorib.github.io/drzonowo/), wtedy Schönau. To kilkanaście kilometrów w jedną stronę. Kilku gospodarzy umówiło się, że postawią własny kościół. Pastor z Drzonowa protestował. Nie posłuchali. W 1818 roku stanął mały drewniany kościół, kryty papą, z wieżyczką i dwoma dzwonami. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Wieś miała wtedy 183 mieszkańców. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
 ![Mimo protestu pastora](assets/kosciol1818.webp)
 
@@ -208,7 +208,7 @@ W marcu 2001 roku gazeta napisała o Międzyborzu długi artykuł pod tytułe
 
 ### Pusty autobus
 
-W tym samym roku gmina postanowiła wozić starsze dzieci do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). 3 września autobus przyjechał i odjechał pusty. Rodzice przez kilka dni nie puszczali dzieci. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) W styczniu 2002 roku odbyło się referendum o odwołanie rady gminy. Zagłosowało za mało osób, by było ważne. Najwięcej, proporcjonalnie, poszło w Międzyborzu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67379)
+W 2001 roku gmina postanowiła wozić starsze dzieci do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). 3 września autobus przyjechał i odjechał pusty. Rodzice przez kilka dni nie puszczali dzieci. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) W styczniu 2002 roku odbyło się referendum o odwołanie rady gminy. Zagłosowało za mało osób, by było ważne. Najwięcej, proporcjonalnie, poszło w Międzyborzu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67379)
 
 Młodsze klasy zostały na miejscu. W 2003 roku uczyło się w nich trzydzieścioro dzieci. Zimą jeździły na kulig saniami ciągniętymi przez konie, a potem piekły kiełbaski przy ognisku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2006 roku szkoła obchodziła sześćdziesiąte urodziny. Przyjechało ponad 250 dawnych uczniów, niektórzy z Ameryki. Dostali książkę o swojej szkole. Napisała ją absolwentka, siostra zakonna Oksana. Na zjazd przyszła też Karolina Wilczyk. Pracowała w tej szkole 46 lat, a kierowała nią 29. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
