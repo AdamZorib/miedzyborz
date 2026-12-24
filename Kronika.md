@@ -74,7 +74,7 @@ Mniej więcej od 1858 roku działał też szynk. W 1900 roku wystawiono go na
 
 ### 176 dzieci w jednej klasie
 
-W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedną klasę i 176 uczniów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48)
+W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedną klasę i 176 uczniów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) Pomogło, choć niewiele. Cztery lata później klasy były trzy, a nauczycieli dwóch: Gustav Baumann i młody Otto Bartz. Dzieci było już dwieście. [65](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
 ### Leśnicy z okolicy
 
@@ -311,10 +311,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 708 | 93 domy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 675 | 100 domów. 603 ewangelików, 69 katolików, 3 Żydów. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 695 | 623 ewangelików, 71 katolików. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
-| 1933 | 652 | Spis powszechny. Cała gmina. [65](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 652 | Spis powszechny. Cała gmina. [66](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 609 | 174 gospodarstwa domowe. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) |
-| 2002 | 426 | Spis powszechny. [66](https://www.polskawliczbach.pl/wies_Miedzyborz_pomorskie) |
-| 2021 | 379 | Spis powszechny. [66](https://www.polskawliczbach.pl/wies_Miedzyborz_pomorskie) |
+| 2002 | 426 | Spis powszechny. [67](https://www.polskawliczbach.pl/wies_Miedzyborz_pomorskie) |
+| 2021 | 379 | Spis powszechny. [67](https://www.polskawliczbach.pl/wies_Miedzyborz_pomorskie) |
 | 2025 | 317 | Sama wieś, 31 grudnia. [62](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
 
 ### Imiona i nazwiska
@@ -369,7 +369,7 @@ W niemieckich wykazach szukaj zestawu *Wehnershof, Kreis Schlochau*. Spotyka si
 
 W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy należeli do Czarnego, po niemiecku Hammerstein. Urząd stanu cywilnego był w Zanderbrück. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Przed budową kościoła, czyli przed 1818 rokiem, wieś należała do parafii w Drzonowie, po niemiecku Schönau. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [67](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -653,13 +653,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 94 „Wehnershof”: 516 osób, 55 domów, 308 urodzonych na miejscu; w 1867 roku 518 osób. Thielengut, nr 92: 37 osób, w 1867 roku 53. — Odczyt ze skanu · XII 2026
 
-65. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+65. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) · DE  
+   S. 126, nr 46: szkoła ewangelicka, 3 klasy, 2 nauczycieli, 200 uczniów; Gustav Baumann i Otto Bartz. — Odczyt ze skanu · XII 2026
+
+66. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Wehnershof: 1925: 665, 1933: 652, 1939: 610. — Sprawdzono ze źródłem · XII 2026
 
-66. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Miedzyborz_pomorskie) · PL  
+67. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Miedzyborz_pomorskie) · PL  
    Mieszkańcy w spisach powszechnych: 426 w 2002 roku i 379 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-67. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
