@@ -4,135 +4,173 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1817 · Wieś z dymu i smoły
 
-Międzybórz leży na polanie wśród lasów, nad rzeczką, która dawniej nazywała się Ballfließ. Dziś mówi się na nią Biała. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578) Do 1945 roku wieś nazywała się Wehnershof. Polska nazwa jest prosta i trafna: między borami. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
+Międzybórz leży na polanie wśród lasów, nad rzeczką, która dawniej nazywała się Ballfließ. Dziś mówi się na nią Biała. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578) Do 1945 roku wieś nazywała się Wehnershof. Polska nazwa jest prosta i trafna: między borami. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
 ### Piec w królewskim lesie
 
-Nie założył jej rycerz ani komtur. Zaczęło się od pieca, w którym z drewna wypalano smołę. Nazwa wzięła się najpewniej od smolarza, który nazywał się Wehner. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) Kiedy to było? Jeden autor podaje rok 1664, drugi 1710, trzeci dopiero 1748. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) [3](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=113) Dokumentów, na które się powołują, nie widzieliśmy.
+Nie założył jej rycerz ani komtur. Zaczęło się od pieca, w którym z drewna wypalano smołę. Nazwa wzięła się najpewniej od właściciela pieca, który nazywał się Wehner albo Warner. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein)
 
-Pewne jest, że około 1800 roku piec jeszcze działał. Kartograf zaznaczył go przy wsi skrótem T.O. Takie same litery są przy sąsiednich osadach. Cała okolica żyła z lasu. [53](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Kiedy to było? Jeden autor podaje rok 1664, drugi dopiero 1748. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) [4](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=113) Pewny jest rok 1710. Karol Stanisław Radziwiłł dał wtedy karczmarzowi Philypowi Thielowi pusty kawał lasu za rzeczką. W dokumencie zapisano, że leży on „naprzeciwko Hamerstynskich smolnych Warnerskich piecow”. [3](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Piece Warnera już więc stały.
+
+![„Smolne Warnerskie piece”](assets/piece1710.webp)
+
+Fragment polskiego dokumentu Karola Stanisława Radziwiłła, druk z 1935 roku. [3](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Kiedy bór kwitnie
+
+Thiel miał postawić dom i karczować las. Przez trzy lata nie płacił nic, potem 45 złotych rocznie. Mógł łowić ryby, ale „do stołu swego, a nie do przedazy”. Mógł warzyć piwo, ale tylko dla siebie. Bydła nie wolno mu było wypędzać do lasu, gdy „bor kwitnie”. Przeszkadzałoby „pszczołom w barciach”. [3](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Tak po drugiej stronie wody powstał Thielengut, czyli majątek Thiela. Dziś to jedna wieś. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Życie z lasu
+
+W 1773 roku urzędnicy zapisali, że ludzie żyją tu głównie z wypalania smoły. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) Około 1800 roku na mapie nadal był tu piec. Kartograf zaznaczył go skrótem T.O. Takie same litery są przy sąsiednim Łuszczynie. [63](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ![T.O., czyli piec smolny](assets/smolarnia1800.webp)
 
-Wenershof na mapie Schroettera. Skrót T.O. to „Theerofen”. [53](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Wenershof na mapie Schroettera. Skrót T.O. to „Theerofen”. [63](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Dziewięciu gospodarzy, dwanaście dymów
 
-W 1773 roku pruscy urzędnicy zastali tu dziewięciu gospodarzy. Prawie wszyscy byli ewangelikami. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) W 1789 roku spis podał dwanaście [dymów](https://adamzorib.github.io/czarne/slownik.html#dym) i dwie nazwy naraz: „Wernershoff albo Theerofen”, czyli Piec Smolny. Wieś należała wtedy do dóbr hrabiego Unruha, pana na [Czarnem](https://adamzorib.github.io/czarne/miasto/). [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398) [10](https://archive.org/details/10000859bsb/page/n92/mode/1up)
+W 1773 roku pruscy urzędnicy zastali tu dziewięciu gospodarzy. Byli ewangelikami. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) W 1789 roku spis podał dwanaście [dymów](https://adamzorib.github.io/czarne/slownik.html#dym) i dwie nazwy naraz: „Wernershoff albo Theerofen”, czyli Piec Smolny. Wieś należała wtedy do dóbr hrabiego Unruha, pana na [Czarnem](https://adamzorib.github.io/czarne/miasto/). [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398) [11](https://archive.org/details/10000859bsb/page/n92/mode/1up)
 
 ![„Wernershoff albo Piec Smolny”](assets/osada1789.webp)
 
-Ostatni wiersz tabeli w topografii Goldbecka: 12 dymów. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398)
+Ostatni wiersz tabeli w topografii Goldbecka: 12 dymów. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398)
 
 ## 1818–1870 · Uparli się
 
 ### Wbrew pastorowi
 
-Wieś należała do parafii w [Drzonowie](https://adamzorib.github.io/drzonowo/), wtedy Schönau. To kilkanaście kilometrów w jedną stronę. Kilku gospodarzy umówiło się, że postawią własny. Pastor z Drzonowa protestował. Nie posłuchali. W 1818 roku stanął mały drewniany kościół, kryty papą, z wieżyczką i dwoma dzwonami. [11](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Wieś miała wtedy 183 mieszkańców. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+Wieś należała do parafii w [Drzonowie](https://adamzorib.github.io/drzonowo/), wtedy Schönau. To kilkanaście kilometrów w jedną stronę. Kilku gospodarzy umówiło się, że postawią własny. Pastor z Drzonowa protestował. Nie posłuchali. W 1818 roku stanął mały drewniany kościół, kryty papą, z wieżyczką i dwoma dzwonami. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Wieś miała wtedy 183 mieszkańców. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
 ![Mimo protestu pastora](assets/kosciol1818.webp)
 
-Dzieje kościoła w książce z 1890 roku. [11](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
+Dzieje kościoła w książce z 1890 roku. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
 
-Na dzwonie z 1833 roku obok nazwiska pastora stało: „drobni gospodarze z Wehnershof”. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+Na dzwonie z 1833 roku obok nazwiska pastora stało: „drobni gospodarze z Wehnershof”. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+
+### Żona gospodarza pilnuje swego
+
+Friederike Trieglaff była żoną miejscowego gospodarza. Miała nad sobą kuratora, czyli ktoś inny zarządzał jej sprawami. W 1863 roku kuratelę zniesiono. 30 marca stanęła przed sądem i oświadczyła, że nie chce wspólnego majątku z mężem. [15](https://archive.org/details/pbc.gda.pl.Nr_18_1_74759)
+
+W tym samym roku wystawiono na licytację zagrodę wdowy Caroline Damitz. Miała dom, sześć mórg ogrodu i roli. Wyceniono ją na 550 talarów. [14](https://archive.org/details/pbc.gda.pl.Nr_24_1_74772)
 
 ### Dwie świece
 
-W 1864 roku dziennik urzędowy wydrukował listę darów dla tutejszego kościoła. Chałupnik Ruhnke dał czarną narzutę na ambonę. Gospodarz Andreas Gehnke przyniósł okrycie ołtarza z czarnego sukna, haftowane złotem. Wdowa Roth podarowała dwie świece. [12](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79) Na liście stoją jedno pod drugim, bez różnicy.
+W lutym 1864 roku dziennik urzędowy wydrukował listę darów, które tutejszy kościół dostał rok wcześniej. Chałupnik Ruhnke dał czarną narzutę na ambonę. Gospodarz Andreas Gehnke przyniósł okrycie ołtarza z czarnego sukna, haftowane złotem. Wdowa Roth podarowała dwie świece. [13](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79) Na liście stoją jedno po drugim, bez różnicy.
 
 ![Kto co podarował](assets/dary1864.webp)
 
-Dary dla kościoła w dzienniku urzędowym. [12](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79)
+Dary dla kościoła w dzienniku urzędowym. [13](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79)
 
 ### Wehner jeszcze tu jest
 
-W 1867 roku wśród właścicieli drobnych działek na granicy wsi i dworu był Friedrich Wehner. [13](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=47) Czy pochodził od tamtego smolarza, nie wiemy. Nazwisko i nazwa wsi nadal się jednak spotykały. Rok później było tu już 52 domy i 535 mieszkańców. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up)
+W 1867 roku wśród właścicieli drobnych działek na granicy wsi i dworu był Friedrich Wehner. [16](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=47) Czy pochodził od tamtego smolarza, nie wiemy. Nazwisko i nazwa wsi nadal się jednak spotykały. Rok później było tu już 52 domy i 535 mieszkańców. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up)
+
+Mniej więcej od 1858 roku działał też szynk. W 1900 roku wystawiono go na sprzedaż. Właściciel zmarł, a ogłoszenie zachwalało „dobry kawałek chleba”. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_089_260188)
 
 ## 1871–1892 · Tysiąc procent podatku
 
 ### 176 dzieci w jednej klasie
 
-W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedną klasę i 176 uczniów. [15](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48)
+W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedną klasę i 176 uczniów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48)
 
 ### Leśnicy z okolicy
 
-W 1886 roku do kościoła w Międzyborzu przypisano na stałe sąsiedni Thielengut, nadleśnictwo Zanderbrück i kilka leśniczówek. [16](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271) Thielengut leżał tuż obok, po drugiej stronie rzeczki.
+W 1886 roku do kościoła w Międzyborzu przypisano na stałe sąsiedni Thielengut, nadleśnictwo Zanderbrück i kilka leśniczówek. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271) Thielengut leżał tuż obok, po drugiej stronie rzeczki.
 
 ![Leśnicy dołączają do parafii](assets/dekret1886.webp)
 
-Fragment dekretu z 10 maja 1886 roku. [16](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271)
+Początek dokumentu, który podpisano 20 stycznia i 9 marca 1886 roku. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271)
 
 ### „Najuboższa w biednym powiecie”
 
-W 1882 roku władze powiatu uznały Międzybórz za najuboższą gminę całego powiatu. A powiat i tak uchodził za biedny. 707 ewangelików płaciło 267 marek podatku państwowego. Do tego dochodziły 2692 marki innych opłat: na gminę, powiat, szkołę, od ziemi i od domów. Dziesięć razy tyle. Sprawa trafiła do gazet, gdy urząd kazał zamknąć walący się kościół i zbudować nowy. [18](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70)
+W 1882 roku władze powiatu uznały Międzybórz za najuboższą gminę całego powiatu. A powiat i tak uchodził za biedny. 707 ewangelików płaciło 267 marek podatku państwowego. Do tego dochodziły 2692 marki innych opłat: na gminę, powiat, szkołę, od ziemi i od domów. Dziesięć razy tyle. Sprawa trafiła do gazet, gdy urząd kazał zamknąć walący się kościół i zbudować nowy. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) Kilka lat później prowincja dopłaciła do brukowania wiejskiej ulicy. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84979)
 
 ![„Najuboższa gmina”](assets/podatki1888.webp)
 
-Wiadomość o podatkach w niemieckiej gazecie dla gmin. [18](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70)
+Wiadomość o podatkach w niemieckiej gazecie dla gmin. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70)
 
 ### Odcisk na pięcie
 
-1 marca 1886 roku robotnik Martin Becker złamał nogę przy układaniu pni. Ponad dwa lata dostawał pełną rentę. Potem przyłapano go kilka razy na kradzieży drewna, a świadkowie mówili, że chodzi bez laski. Lekarz obejrzał jego stopy. Na tej podobno bezużytecznej były takie same odciski jak na zdrowej. Rentę obcięto o połowę. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690464)
+1 marca 1886 roku robotnik Martin Becker złamał nogę przy układaniu pni. Ponad dwa lata dostawał pełną rentę. Potem przyłapano go kilka razy na kradzieży drewna, a świadkowie mówili, że chodzi bez laski. Lekarz obejrzał jego stopy. Na tej podobno bezużytecznej były takie same odciski jak na zdrowej. Rentę obcięto o połowę. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690464)
 
 ### Rzeźnik przed sądem
 
-Zimą 1889 roku sąd w Chojnicach sądził szewca z Czarnego, który ukrył majątek przed wierzycielami. Wśród oskarżonych o pomoc był rzeźnik Gustav Zahrt z Międzyborza. Żandarmi szukali u niego dokumentu. Przeszukali wszystko. Rozpruli nawet pościel w kołysce jego dziecka. Nic nie znaleźli. [21](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) [23](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939)
+Zimą 1889 roku sąd w Chojnicach sądził szewca z Czarnego, który ukrył majątek przed wierzycielami. Wśród oskarżonych o pomoc był rzeźnik Gustav Zahrt z Międzyborza. Urzędnik z żandarmem szukał u niego pewnego dokumentu. Przyszli w nocy. Przeszukali wszystko. Rozpruli nawet pościel w kołysce jego dziecka. Nic nie znaleźli. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939)
 
-Szewc pisał do Zahrta tajne liściki z więzienia. Straż je przejęła. 1 marca późnym wieczorem zapadł wyrok. Szewc dostał prawie trzy lata ciężkiego więzienia. Zahrta uniewinniono. [22](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84938) [24](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940)
+Szewc pisał do Zahrta tajne liściki z więzienia. Straż je przejęła. 1 marca późnym wieczorem zapadł wyrok. Szewc dostał prawie trzy lata ciężkiego więzienia. Zahrta uniewinniono. [28](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84938) [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940)
 
 ### Ogłoszenie
 
-„Moje zaręczyny z panem Herrmannem Altmannem z Wehnershof uważam niniejszym za zerwane”. Ernestine Goldemann podpisała to w Chojnicach 25 października 1889 roku i oddała do gazety. [25](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85161) O powodach nie napisała ani słowa.
+„Moje zaręczyny z panem Herrmannem Altmannem z Wehnershof uważam niniejszym za zerwane”. Ernestine Goldemann podpisała to w Chojnicach 25 października 1889 roku i oddała do gazety. [31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85161) O powodach nie napisała ani słowa.
 
 ## 1892–1945 · Wieża, która się chwiała
 
 ### Nie dzwonić
 
-„Szczególnie smutno jest w Wehnershof”, pisano w 1895 roku o starym kościele. Bale spróchniały, wiatr i deszcz wchodziły do środka. Wieża chwiała się przy każdym pociągnięciu dzwonu, więc na pogrzebach przestano dzwonić. Drewniany balkon dla dzieci podpierały słupki. Zdarzało się, że pastor przerywał nabożeństwo i prosił, żeby zeszły, bo runie na ludzi. [26](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104)
+„Szczególnie smutno jest w Wehnershof”, pisano w 1895 roku o starym kościele. Bale spróchniały, wiatr i deszcz wchodziły do środka. Wieża chwiała się przy każdym pociągnięciu dzwonu, więc na pogrzebach przestano dzwonić. Balkon przy organach podpierały słupki. Policja pozwoliła wchodzić na niego najwyżej pięćdziesięciorgu dzieciom. Mimo to stawali tam ludzie, bo na dole nie było już miejsca. Pastor nieraz w czasie nabożeństwa prosił, żeby zeszli, bo balkon zagrażał tym, którzy siedzieli pod nim. [32](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104)
 
 ![„Szczególnie smutno jest w Wehnershof”](assets/kosciol1895.webp)
 
-Sprawozdanie towarzystwa, które wspierało biedne parafie. [26](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104)
+Sprawozdanie towarzystwa, które wspierało biedne parafie. [32](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104)
 
 ### Zielone na zawsze
 
-W lasach wokół Czarnego rosły cisy. Przyrodnik Hugo Conwentz zapisał w 1898 roku zwyczaj, który znalazł „szczególnie we wsi Wehnershof”. Trumny i groby zdobiono wieńcami z cisu. Małe gałązki kładziono także na zmarłych. W starym kościele wieńce miały wisieć na pamiątkę po tych, którzy odeszli. [31](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78) Dziś w okolicy jest rezerwat cisów. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578)
+W lasach wokół Czarnego rosły cisy. Przyrodnik Hugo Conwentz zapisał w 1898 roku zwyczaj, który znalazł „szczególnie we wsi Wehnershof”. Trumny i groby zdobiono wieńcami z cisu. Małe gałązki kładziono także na zmarłych. W starym kościele wieńce miały wisieć na pamiątkę po tych, którzy odeszli. [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78) Dziś w okolicy jest rezerwat cisów. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578)
 
 ![Wieńce z cisu](assets/cis1898.webp)
 
-Hugo Conwentz o zwyczajach w okolicy Czarnego. [31](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
+Hugo Conwentz o zwyczajach w okolicy Czarnego. [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
 
 ### Ze śpiewem do nowego
 
-Na budowę zbierano pieniądze w kościołach całej prowincji. [20](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84390) 13 września 1898 roku dzieci i cała wieś poszły ze śpiewem od szkoły do starego kościoła. Pożegnał go pastor Below, który służył tu prawie dziesięć lat wcześniej. Potem wszyscy przeszli do nowego. Było dwunastu duchownych. Nauczyciel i organista dostał order, a obiad podano w szkole. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) Ten kościół stoi do dziś, jest teraz katolicki. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+Na budowę zbierano pieniądze w kościołach całej prowincji. [25](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84390) 13 września 1898 roku dzieci i cała wieś poszły ze śpiewem od szkoły do starego kościoła. Pożegnał go pastor Below, który służył tu prawie dziesięć lat wcześniej. Potem wszyscy przeszli do nowego. Było dwunastu duchownych. Nauczyciel i organista dostał order, a obiad podano w szkole. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) Ten kościół stoi do dziś, jest teraz katolicki. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
 ![Od szkoły do starego kościoła](assets/poswiecenie1898.webp)
 
-Relacja z 13 września. Nauczyciel nazywał się Baumann, nie „Ballmann”. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) [30](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=173)
+Relacja z 13 września. Nauczyciel nazywał się Baumann, nie „Ballmann”. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) [37](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=173)
 
 ### Pieniądze w piecu
 
-Kilka tygodni wcześniej okradziono matkę i siostrę Theodora Freitaga. Trzymały oszczędności, 52 marki i 60 fenigów, w blaszance w piecu. Złodziej wszedł po drabinie przez strych. Sąd uznał, że był to sam Theodor, i dał mu rok więzienia. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+Kilka tygodni wcześniej okradziono matkę i siostrę Theodora Freitaga. Trzymały oszczędności, 52 marki i 60 fenigów, w blaszance w piecu. Złodziej wszedł po drabinie przez strych. Nikt go nie widział, ale poszlaki były mocne. Sąd uznał, że był to sam Theodor, i dał mu rok więzienia. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+
+### Piąta rano
+
+Od 1884 roku wieś miała pocztę, a od 1887 telegraf. [19](https://www.digitale-sammlungen.de/de/view/bsb11501998?page=164) [21](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=487) W 1897 roku listonosz wychodził stąd pieszo o piątej rano, a drugi raz po południu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_266_264807)
+
+### Co może nauczyciel
+
+W lipcu 1898 roku nauczyciel Baumann mówił kolegom w Rzeczenicy, jak służyć wsi także po lekcjach. Wymienił dobre książki, śpiew, kasy pożyczkowe, sady i pszczoły, pomoc biednym i radę w chorobie. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221)
+
+### Kamienne młotki
+
+W 1900 roku inspektor szkolny Lettau wysłał do muzeum w Gdańsku kamienne młotki znalezione w Międzyborzu i dwóch innych wsiach. Były gładko wypolerowane, a niektóre bardzo zużyte. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919) Ludzie byli tu więc na długo przed smolarzem Wehnerem.
 
 ### Szczyt i spadek
 
-W 1895 roku mieszkało tu 817 osób, najwięcej ze wszystkich spisów. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) W 1910 roku było ich już tylko 675. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1927 roku do szkoły chodziło 92 dzieci. Miały już trzy klasy i dwóch nauczycieli. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+W 1895 roku mieszkało tu 817 osób, najwięcej ze wszystkich spisów. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) W 1910 roku było ich już tylko 675. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1927 roku do szkoły chodziło 92 dzieci. Miały już trzy klasy i dwóch nauczycieli. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
 ![675 mieszkańców](assets/spis1910.webp)
 
-Wehnershof pod numerem 85 w spisie powszechnym. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Wehnershof pod numerem 85 w spisie powszechnym. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![92 dzieci](assets/szkola1927.webp)
+
+Szkoła w pruskim wykazie, tu pod nazwą Wehnersdorf. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
 ### Gość, który patrzył pod nogi
 
-10 lipca 1907 roku wprowadził się tu na jakiś czas przyrodnik Fritz Römer. Stąd wychodził w okoliczne lasy i spisywał rośliny. Zajrzał też na wiejską ulicę. Zanotował na niej dwa gatunki przetacznika, a przy polach żyta obcą trawę, która się tu zadomowiła. [35](https://archive.org/details/schriften484919071908phys)
+10 lipca 1907 roku wprowadził się tu na jakiś czas przyrodnik Fritz Römer. Stąd wychodził w okoliczne lasy i spisywał rośliny. Zajrzał też na wiejską ulicę. Zanotował na niej dwa gatunki przetacznika, a przy polach żyta obcą trawę, która się tu zadomowiła. [45](https://archive.org/details/schriften484919071908phys)
 
 ### Most z betonu
 
-W czasie pierwszej wojny światowej przy leśnej drodze z Czarnego do wsi stał już nowy most z żelbetu. Kosztował około 17 tysięcy marek. Zaraz po budowie popękały poręcze. Naprawiono je, a one pękły znowu. [32](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up)
+W czasie pierwszej wojny światowej przy leśnej drodze z Czarnego do wsi stał już nowy most z żelbetu. Kosztował około 17 tysięcy marek. Zaraz po budowie popękały poręcze. Naprawiono je, a one pękły znowu. [42](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up)
 
 ![Most na drodze do wsi](assets/most1919.webp)
 
-Most przez Zahnefließ, dziś Czernicę, przy leśnej drodze z Czarnego. [32](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up)
+Most przez Zahnefließ, dziś Czernicę, przy leśnej drodze z Czarnego. [42](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up)
 
 ### Szparagi na piasku
 
@@ -140,7 +178,7 @@ Przed wojną było tu 59 gospodarstw mniejszych niż pięć hektarów. Z samej 
 
 ### Luty 1945 roku
 
-25 lutego o jedenastej ruszył w tę stronę radziecki korpus pancerny. Według wspomnienia sprzed lat oddział majora Sorokina zajął wieś „zdecydowanym atakiem”. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Kalendarz w innej gazecie podał datę 27 lutego. [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+25 lutego o jedenastej ruszył w tę stronę radziecki korpus pancerny. Według artykułu z 1985 roku oddział majora Sorokina zajął wieś „zdecydowanym atakiem”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Kalendarz w innej gazecie podał datę 27 lutego. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## 1945–1989 · Swojacy z tych samych stron
 
@@ -150,101 +188,111 @@ Przez chwilę po wojnie wieś nazywała się Ludwikowo. W 1946 roku ogłoszono
 
 ### Siedemdziesiąt rodzin
 
-W 1947 roku w akcji „Wisła” wojsko wysiedliło Ukraińców i Łemków z południowego wschodu Polski. Część trafiła tutaj. We wrześniu 1947 roku mieszkały w Międzyborzu 23 rodziny polskie i 70 ukraińskich, czyli trzy na cztery. [40](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Od 1969 roku w miejscowym kościele odprawiano także nabożeństwa greckokatolickie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+W 1947 roku w akcji „Wisła” wojsko wysiedliło Ukraińców i Łemków z południowego wschodu Polski. Część trafiła tutaj. We wrześniu 1947 roku mieszkały w Międzyborzu 23 rodziny polskie i 70 ukraińskich, czyli trzy na cztery. [50](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Od 1969 roku w miejscowym kościele odprawiano także nabożeństwa greckokatolickie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 ### Klub czy sklep?
 
-W czerwcu 1971 roku gazeta opisała wojnę o klub „Ruchu”. Młodzież skarżyła się, że jest zamknięty, a jeśli otwarty, to sprzedaje proszek do prania. „Nawet gołąbki w słoiku można u nas kupić. Z samych gazet nie byłoby zysku”, bronił się mąż klubowej, Piotr Markiewicz. Kierownik szkoły Jan Lipski przyznał młodym rację. Dodał jednak: „nie spotkałem się jeszcze z ani jedną propozycją pracy w klubie, która wyszłaby od młodzieży”. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066)
+W czerwcu 1971 roku gazeta opisała wojnę o klub „Ruchu”. Młodzież skarżyła się, że jest zamknięty, a jeśli otwarty, to sprzedaje proszek do prania. „Nawet gołąbki w słoiku można u nas kupić. Z samych gazet nie byłoby zysku”, bronił się mąż klubowej, Piotr Markiewicz. Kierownik szkoły Jan Lipski przyznał młodym rację. Dodał jednak: „nie spotkałem się jeszcze z ani jedną propozycją pracy w klubie, która wyszłaby od młodzieży”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066)
 
-Prawie wszyscy przyjechali tu po wojnie z tych samych stron. „Swojacy, ale zawzięci”, usłyszała dziennikarka. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066)
+Prawie wszyscy przyjechali tu po wojnie z tych samych stron. „Swojacy”, ale „zawzięci, skłonni do sporów”, zapisała dziennikarka po rozmowie z Markiewiczami. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066)
 
 ### Uczeń do pieców
 
-Dawna wieś pieców smolnych miała po wojnie swojego zduna. W 1966 roku Michał Waszczur szukał przez gazetę ucznia do zawodu. Wymagał siedmiu klas. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66162)
+Dawna wieś pieców smolnych miała po wojnie swojego zduna. W 1966 roku Michał Waszczur szukał przez gazetę ucznia do zawodu. Wymagał siedmiu klas. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66162)
 
 ## Od 1989 · „Miejscowość, która nie zginie”
 
 ### Jeden dach, dwa obrządki
 
-W marcu 2001 roku gazeta dała Międzyborzowi całą stronę i tytuł: „Miejscowość, która nie zginie”. Ponad połowa mieszkańców była wyznania greckokatolickiego. Dach kościoła, w którym modlili się jedni i drudzy, naprawili wspólnie. Szkoda tylko, że przy okazji zniknęło bocianie gniazdo. Gdy miano zamknąć ośrodek zdrowia, mieszkańcy sami znaleźli lekarzy. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578)
+W marcu 2001 roku gazeta napisała o Międzyborzu długi artykuł pod tytułem „Miejscowość, która nie zginie”. Ponad połowa mieszkańców była wyznania greckokatolickiego. Dach kościoła, w którym modlili się jedni i drudzy, naprawili wspólnie. Szkoda tylko, że przy okazji zniknęło bocianie gniazdo. Gdy miano zamknąć ośrodek zdrowia, mieszkańcy sami znaleźli lekarzy. Łatwo jednak nie było. Prawie połowa ludzi nie miała pracy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578)
 
 ### Pusty autobus
 
-W tym samym roku gmina postanowiła wozić starsze dzieci do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). 3 września autobus przyjechał i odjechał pusty. Rodzice przez kilka dni nie puszczali dzieci. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) W styczniu 2002 roku odbyło się referendum o odwołanie rady gminy. Zagłosowało za mało osób, by było ważne. Najwięcej, proporcjonalnie, poszło w Międzyborzu. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67379)
+W tym samym roku gmina postanowiła wozić starsze dzieci do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). 3 września autobus przyjechał i odjechał pusty. Rodzice przez kilka dni nie puszczali dzieci. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) W styczniu 2002 roku odbyło się referendum o odwołanie rady gminy. Zagłosowało za mało osób, by było ważne. Najwięcej, proporcjonalnie, poszło w Międzyborzu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67379)
 
-Młodsze klasy zostały na miejscu. W 2003 roku uczyło się w nich trzydzieścioro dzieci. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2006 roku szkoła obchodziła sześćdziesiąte urodziny. Przyjechało ponad 250 dawnych uczniów, niektórzy z Ameryki. Dostali książkę o swojej szkole. Napisała ją absolwentka, siostra zakonna Oksana. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+Młodsze klasy zostały na miejscu. W 2003 roku uczyło się w nich trzydzieścioro dzieci. Zimą jeździły na kulig saniami ciągniętymi przez konie, a potem piekły kiełbaski przy ognisku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2006 roku szkoła obchodziła sześćdziesiąte urodziny. Przyjechało ponad 250 dawnych uczniów, niektórzy z Ameryki. Dostali książkę o swojej szkole. Napisała ją absolwentka, siostra zakonna Oksana. Na zjazd przyszła też Karolina Wilczyk. Pracowała w tej szkole 46 lat, a kierowała nią 29. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
 ### Dwadzieścia jeden dni
 
-Jesienią 2005 roku w wiejskiej studni wykryto arsen. Ujęcie zamknięto. Do picia gmina przysłała wodę mineralną. Przed domami stanęły beczki, a wodę do mycia i dla zwierząt wozili strażacy ochotnicy z Rzeczenicy. Jeździli także w niedziele i 1 listopada. Przez 21 dni przywieźli 180 900 litrów i przejechali 2264 kilometry, czyli mniej więcej tyle, ile do Barcelony. Żaden nie wziął za to pieniędzy. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967) Potem wykopano nową studnię. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967)
+Jesienią 2005 roku w wiejskiej studni wykryto arsen. Ujęcie zamknięto. „Trzeba nosić wodę do domu w miskach, wiadrach, beczkach”, mówili mieszkańcy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) Do picia gmina przysłała wodę mineralną. Przed domami stanęły beczki, a wodę do mycia i dla zwierząt wozili strażacy ochotnicy z Rzeczenicy. Jeździli także w niedziele i 1 listopada. Przez 21 dni przywieźli 180 900 litrów i przejechali 2264 kilometry, czyli mniej więcej tyle, ile do Barcelony. Żaden nie wziął za to pieniędzy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967) Potem wykopano nową studnię. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967)
 
 ### Wianki na rzece
 
-W czerwcu 2010 roku odbyła się tu druga Noc Kupały. „Aż żal puścić je z prądem rzeki”, napisała gazeta o wiankach. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82632) Piętnaście lat później gmina nadal wymieniała to święto wśród swoich imprez. Pod koniec 2025 roku wieś miała 317 mieszkańców. [52](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7)
+W czerwcu 2010 roku odbyła się tu druga Noc Kupały. „Aż żal puścić je z prądem rzeki”, napisała gazeta o wiankach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82632) Piętnaście lat później gmina nadal wymieniała to święto wśród swoich imprez. Pod koniec 2025 roku wieś miała 317 mieszkańców. [62](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7)
 
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**1765** — Najpóźniej wtedy wieś jest wymieniona w spisie królewskich dóbr. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
+**28 II 1710** — Smolne piece Warnera w dokumencie dla sąsiada, Philypa Thiela. [3](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**1773** — Dziewięciu gospodarzy w nowej osadzie w lesie. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+**1765** — Najpóźniej wtedy wieś jest wymieniona w spisie królewskich dóbr. [6](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
 
-**1789** — Dwanaście domów i dwie nazwy. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398)
+**1773** — Dziewięciu gospodarzy w nowej osadzie w lesie. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
-**ok. 1800** — Mapa zaznacza piec smolny. [53](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+**1789** — Dwanaście domów i dwie nazwy. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398)
 
-**1818** — Budowa drewnianego kościoła. [11](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
+**ok. 1800** — Mapa zaznacza piec smolny. [63](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-**1833** — Dzwon od „drobnych gospodarzy”. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+**1818** — Budowa drewnianego kościoła. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
 
-**1864** — Narzuta, haft i dwie świece. [12](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79)
+**1833** — Dzwon od „drobnych gospodarzy”. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
-**1868** — 535 mieszkańców w 52 domach. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up)
+**30 III 1863** — Friederike Trieglaff nie chce wspólnego majątku z mężem. [15](https://archive.org/details/pbc.gda.pl.Nr_18_1_74759)
 
-**1883** — Jedna klasa, 176 dzieci. [15](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48)
+**1863** — Narzuta, haft i dwie świece. [13](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79)
 
-**10 V 1886** — Leśnicy z okolicy należą do tutejszego kościoła. [16](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271)
+**1868** — 535 mieszkańców w 52 domach. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up)
 
-**1888** — Gazeta pisze o najuboższej gminie powiatu. [18](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70)
+**1883** — Jedna klasa, 176 dzieci. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48)
 
-**1 VIII 1888** — Robotnik Becker traci połowę renty. [19](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690464)
+**1884** — Wieś ma pocztę. [19](https://www.digitale-sammlungen.de/de/view/bsb11501998?page=164)
 
-**1 III 1889** — Rzeźnik Zahrt uniewinniony. [24](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940)
+**9 III 1886** — Leśnicy z okolicy należą na stałe do tutejszego kościoła. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271)
 
-**25 X 1889** — Zerwane zaręczyny. [25](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85161)
+**1888** — Gazeta pisze o najuboższej gminie powiatu. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70)
 
-**1895** — Wieża chwieje się od dzwonu. [26](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104)
+**1 VIII 1888** — Robotnik Becker traci połowę renty. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690464)
 
-**1895** — 817 mieszkańców. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+**1 III 1889** — Rzeźnik Zahrt uniewinniony. [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940)
 
-**11 VIII 1898** — Kradzież pieniędzy schowanych w piecu. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+**25 X 1889** — Zerwane zaręczyny. [31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85161)
 
-**13 IX 1898** — Poświęcenie nowego kościoła. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276)
+**1895** — Wieża chwieje się od dzwonu. [32](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104)
 
-**10 VII 1907** — Przyrodnik Römer wprowadza się do wsi. [35](https://archive.org/details/schriften484919071908phys)
+**1895** — 817 mieszkańców. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
-**1 V 1927** — Trzy klasy i 92 uczniów. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+**VII 1898** — Nauczyciel Baumann mówi, jak służyć wsi. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221)
 
-**25 albo 27 II 1945** — Wieś zajmuje Armia Czerwona. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**11 VIII 1898** — Kradzież pieniędzy schowanych w piecu. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+
+**13 IX 1898** — Poświęcenie nowego kościoła. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276)
+
+**1900** — Kamienne młotki jadą do muzeum w Gdańsku. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919)
+
+**10 VII 1907** — Przyrodnik Römer wprowadza się do wsi. [45](https://archive.org/details/schriften484919071908phys)
+
+**1 V 1927** — Trzy klasy i 92 uczniów. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**25 albo 27 II 1945** — Wieś zajmuje Armia Czerwona. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **1946** — Ludwikowo zostaje Międzyborzem. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
-**14 IX 1947** — 23 rodziny polskie i 70 ukraińskich. [40](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10)
+**14 IX 1947** — 23 rodziny polskie i 70 ukraińskich. [50](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10)
 
-**1969** — Pierwsze nabożeństwa greckokatolickie w kościele. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+**1969** — Pierwsze nabożeństwa greckokatolickie w kościele. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
-**VI 1971** — Reportaż o klubie „Ruchu”. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066)
+**VI 1971** — Reportaż o klubie „Ruchu”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066)
 
-**23 III 2001** — „Miejscowość, która nie zginie”. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578)
+**23 III 2001** — „Miejscowość, która nie zginie”. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578)
 
-**3 IX 2001** — Autobus odjeżdża pusty. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
+**3 IX 2001** — Autobus odjeżdża pusty. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
-**jesień 2005** — Arsen w wodzie. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964)
+**jesień 2005** — Arsen w wodzie. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964)
 
-**2006** — Sześćdziesiąt lat szkoły. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+**2006** — Sześćdziesiąt lat szkoły. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
-**VI 2010** — Druga Noc Kupały. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82632)
+**VI 2010** — Druga Noc Kupały. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82632)
 
 ## Liczby, nazwy, osoby
 
@@ -254,23 +302,33 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1818 | 183 | 25 domów. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
-| 1868 | 535 | Sama wieś, 52 domy. 507 ewangelików, 22 katolików. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) |
-| 1885 | 774 | 88 domów. 691 ewangelików, 68 katolików, 15 Żydów. [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
-| 1895 | 817 | 90 domów. 732 ewangelików, 77 katolików, 8 Żydów. W samym Petershofie, dziś Cierniki, 116 osób. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) |
-| 1905 | 708 | 93 domy. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
-| 1910 | 675 | 100 domów. 603 ewangelików, 69 katolików, 3 Żydów. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 1925 | 695 | 623 ewangelików, 71 katolików. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
+| 1818 | 183 | 25 domów. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
+| 1868 | 535 | Sama wieś, 52 domy. 507 ewangelików, 22 katolików, 6 innych. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) |
+| 1885 | 774 | 88 domów. 691 ewangelików, 68 katolików, 15 Żydów. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
+| 1895 | 817 | 90 domów. 732 ewangelików, 77 katolików, 8 Żydów. W samym Petershofie, dziś Cierniki, 116 osób. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) |
+| 1905 | 708 | 93 domy. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 675 | 100 domów. 603 ewangelików, 69 katolików, 3 Żydów. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 695 | 623 ewangelików, 71 katolików. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
 | 1939 | 609 | 174 gospodarstwa domowe. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) |
-| 2025 | 317 | Sama wieś, 31 grudnia. [52](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
+| 2025 | 317 | Sama wieś, 31 grudnia. [62](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
 
 ### Imiona i nazwiska
+
+**Philyp Thiel** — karczmarz, osadnik po drugiej stronie rzeczki, 1710 rok
+
+**Friederike Trieglaff** — żona gospodarza, 1863 rok
+
+**Caroline Damitz** — wdowa, właścicielka zagrody
+
+**Lettau** — inspektor szkolny
+
+**Karolina Wilczyk** — nauczycielka i kierowniczka szkoły
 
 **Friedrich Wehner** — właściciel gruntu w 1867 roku, nosił nazwisko z nazwy wsi
 
 **Pastor Loeck** — podpisany na dzwonie z 1833 roku
 
-**Ruhnke i Andreas Gehnke** — chałupnik i gospodarz, ofiarodawcy z 1864 roku
+**Ruhnke i Andreas Gehnke** — chałupnik i gospodarz, ofiarodawcy z 1863 roku
 
 **Wdowa Roth** — podarowała kościołowi dwie świece
 
@@ -286,7 +344,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Gustav Baumann** — nauczyciel i organista, odznaczony w 1898 roku
 
-**Theodor Freitag** — okradł matkę i siostrę
+**Theodor Freitag** — skazany za kradzież pieniędzy matki i siostry
 
 **Hugo Conwentz** — przyrodnik, opisał wieńce z cisu
 
@@ -304,9 +362,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Wehnershof, Kreis Schlochau*. Spotyka się też zapisy Wernershoff, Wehnershoff, Wehnersdorf i Theerofen.
 
-W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy należeli do Czarnego, po niemiecku Hammerstein. Urząd stanu cywilnego był w Zanderbrück. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Przed budową kościoła, czyli przed 1818 rokiem, wieś należała do parafii w Drzonowie, po niemiecku Schönau. [11](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
+W 1910 roku ewangelicy mieli parafię na miejscu, a katolicy należeli do Czarnego, po niemiecku Hammerstein. Urząd stanu cywilnego był w Zanderbrück. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Przed budową kościoła, czyli przed 1818 rokiem, wieś należała do parafii w Drzonowie, po niemiecku Schönau. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [54](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -318,27 +376,27 @@ Dotknij punktu na mapie, aby poznać jego związek z Międzyborzem. Możesz prz
 
 ### Międzybórz (Wehnershof)
 
-Wieś na polanie, z trzech stron las. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+Wieś na polanie, z trzech stron las. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
 
 ### Sporysz (Zanderbrück)
 
-Dawne nadleśnictwo. Tutejsi leśnicy należeli do kościoła w Międzyborzu. [16](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
+Dawne nadleśnictwo. Tutejsi leśnicy należeli do kościoła w Międzyborzu. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
 ### Iwie (Ibenwerder)
 
-Leśnictwo, w którym rosły cisy. [35](https://archive.org/details/schriften484919071908phys) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
+Leśnictwo, w którym rosły cisy. [45](https://archive.org/details/schriften484919071908phys) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
 ### Łuszczyn (Lustingshof)
 
-W 1664 roku smolarz płacił tu za wyrąb drzew na smołę. [4](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
+W 1664 roku smolarz płacił tu za karcze, czyli pniaki, z których wypalał smołę. [5](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
 ### Dzików (Dickhof)
 
-Kolejna osada smolarzy, założona tak jak Międzybórz w królewskim lesie. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+Kolejna osada smolarzy, założona tak jak Międzybórz w królewskim lesie. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
 ### Przyrzecze (Ziemermühle)
 
-Młyn nad rzeką. W 1914 roku młynarz Matz miał telefon. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
+Młyn nad rzeką. W 1914 roku młynarz Matz miał telefon. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
 ### Breńsk (Brenzig)
 
@@ -346,7 +404,7 @@ Wieś sołecka, do której należą dziś Dzików i Przyrzecze. [1](https://rep
 
 ### Rzeczenica (Stegers)
 
-Stamtąd w 2005 roku strażacy wozili wodę. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967)
+Stamtąd w 2005 roku strażacy wozili wodę. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967)
 
 **Kroniki okolicy** [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -356,43 +414,43 @@ Mapa z 1935 roku. Wchodzimy od północy, przez rzeczkę, i wychodzimy drogą
 
 ### Wjazd od północy (Straße nach Zanderbrück)
 
-Droga z lasu dochodzi do rzeczki. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+Droga z lasu dochodzi do rzeczki. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
 
 ### Thielengut (Thielengut)
 
-Osada za rzeczką. W 1885 roku mieszkało tu 57 osób. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [17](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176)
+Osada za rzeczką. W 1885 roku mieszkało tu 57 osób. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176)
 
 ### Kościół (Kirche)
 
-Ten z 1898 roku. Stary, drewniany, rozebrano. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [31](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
+Ten z 1898 roku. Stary, drewniany, rozebrano. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
 
 ### Cmentarz (Friedhof)
 
-Na dawnych grobach leżały wieńce z cisu. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [31](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
+Na dawnych grobach leżały wieńce z cisu. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
 
 ### Boisko (Sportplatz)
 
-Było tu już w 1935 roku. Karta zabytków mówi, że drugi cmentarz wsi zniknął pod boiskiem. Czy pod tym, nie wiemy. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz-cmentarz.html)
+Było tu już w 1935 roku. Karta zabytków mówi, że drugi cmentarz wsi zniknął pod boiskiem. Czy pod tym, nie wiemy. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz-cmentarz.html)
 
 ### Staw (Teich)
 
-Mały staw na polach za wsią. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+Mały staw na polach za wsią. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
 
 ### Droga na Czarne (Straße nach Hammerstein)
 
-Tędy szło się do miasta. Dalej w lesie zbudowano betonowy most. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [32](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up)
+Tędy szło się do miasta. Dalej w lesie zbudowano betonowy most. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [42](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up)
 
 ## Wehnershof im Kreis Schlochau
 
-Międzybórz, bis 1945 Wehnershof, entstand aus einem Teerofen im königlichen Wald. Der Name geht wohl auf einen Teerbrenner Wehner zurück. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) 1789 hieß der Ort noch „Wernershoff oder Theerofen“. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398)
+Międzybórz, bis 1945 Wehnershof, entstand aus einem Teerofen im königlichen Wald. Der Name geht wohl auf einen Teerbrenner Wehner zurück. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) 1789 hieß der Ort noch „Wernershoff oder Theerofen“. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398)
 
-1818 bauten mehrere Bauern gegen den Protest des Pfarrers in Schönau eine kleine Holzkirche. [11](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) 1888 galt Wehnershof als ärmste Gemeinde des Kreises. [18](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) Der Turm der alten Kirche wackelte bei jedem Glockenzug. Am 13. September 1898 wurde die neue Kirche eingeweiht. [26](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104) [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276)
+1818 bauten mehrere Bauern gegen den Protest des Pfarrers in Schönau eine kleine Holzkirche. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) 1888 galt Wehnershof als ärmste Gemeinde des Kreises. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) Der Turm der alten Kirche wackelte bei jedem Glockenzug. Am 13. September 1898 wurde die neue Kirche eingeweiht. [32](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104) [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276)
 
-Särge und Gräber schmückte man hier mit Kränzen aus Eibe. [31](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
+Särge und Gräber schmückte man hier mit Kränzen aus Eibe. [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
 
-Einwohner: 535 im Jahr 1868, 817 im Jahr 1895, 675 im Jahr 1910, 609 im Jahr 1939. [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein)
+Einwohner: 535 im Jahr 1868, 817 im Jahr 1895, 675 im Jahr 1910, 609 im Jahr 1939. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein)
 
-Zur Familienforschung: 1910 evangelisches Kirchspiel Wehnershof, katholisches Kirchspiel Hammerstein, Standesamt Zanderbrück. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Zur Familienforschung: 1910 evangelisches Kirchspiel Wehnershof, katholisches Kirchspiel Hammerstein, Standesamt Zanderbrück. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ## Źródła i opracowania
 
@@ -404,162 +462,192 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 2. [M. Vollack, H. Lemke, opisy gmin powiatu Schlochau (Der Kreis Schlochau), strona ziomkostwa](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) · DE  
    Hasło Wehnershof: piec smolny i nazwisko Wehner, wzmianka 1710, dane o gminie przed 1945 rokiem. — Opracowanie wtórne · odczyt XII 2026
 
-3. [W. Maas, wykaz osad powstałych w Prusach Królewskich, 1958](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=113) · DE  
+3. [Documenta Capitaneatus Slochoviensis, wyd. P. Panske, Toruń 1935 (Fontes TNT 28)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   Nr 153, s. 174–176 (obrazy 196–198): przywilej Karola Stanisława Radziwiłła dla Philypa Thiela, Warszawa 28 II 1710; „Warnerskie” smolne piece. — Odczyt ze skanu · XII 2026
+
+4. [W. Maas, wykaz osad powstałych w Prusach Królewskich, 1958](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=113) · DE  
    S. 105 (skan 113), nr 928: „Entstand 1748 als Teerofen (Blanke)”; w 1880 jeszcze „Teerofen”. — Tekst rozpoznany maszynowo · XII 2026
 
-4. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w r. 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+5. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w r. 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 172 (obraz 190): smolnik „z Lustingsgartu” przy wsi Stegry płaci 5 fl. od karczy na smołę. Sąsiednia osada, nie Międzybórz. — Tekst rozpoznany maszynowo · XII 2026
 
-5. [E. Bahr, Die Verwaltungsgebiete Königlich-Preußens 1454–1772, 1938 (Zeitschrift des Westpreußischen Geschichtsvereins, z. 74)](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) · DE  
+6. [E. Bahr, Die Verwaltungsgebiete Königlich-Preußens 1454–1772, 1938 (Zeitschrift des Westpreußischen Geschichtsvereins, z. 74)](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) · DE  
    Starostwo Hammerstein: osady z lustracji 1765, wśród nich Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
 
-6. [Atlas ewangelickiego Pomorza: Międzybórz (Wehnershof), kościół ewangelicki, stan na 24 XII 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) · PL  
+7. [Atlas ewangelickiego Pomorza: Międzybórz (Wehnershof), kościół ewangelicki, stan na 24 XII 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) · PL  
    Kataster 1773, liczba dymów 1818, spisy, kościoły 1818 i 1898, dzwony, współrzędne kościoła z OpenStreetMap. — Opracowanie wtórne · odczyt XII 2026
 
-7. [Atlas ewangelickiego Pomorza: cmentarze w Międzyborzu, stan na 24 XII 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz-cmentarz.html) · PL  
+8. [Atlas ewangelickiego Pomorza: cmentarze w Międzyborzu, stan na 24 XII 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz-cmentarz.html) · PL  
    Karty cmentarzy z 1990 i 1992 roku, położenie, najstarsze nagrobki, drugi cmentarz pod boiskiem. — Opracowanie wtórne · odczyt XII 2026
 
-8. [Meßtischblatt 1∶25 000, arkusz 2268 Stegers, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) · MAPA  
+9. [Meßtischblatt 1∶25 000, arkusz 2268 Stegers, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) · MAPA  
    Wieś, Thielengut za rzeką Ballfließ, Sportplatz, dwie szosy, Lustingshof. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-9. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, Marienwerder 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398) · DE  
+10. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, Marienwerder 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398) · DE  
    S. 250 wykazu: „Wernershoff oder Theerofen”, dawna królewska nowa osada oddana na prawach szlacheckich, 12 dymów. — Odczyt ze skanu · XII 2026
 
-10. [J. F. Goldbeck, Vollständige Topographie…, cz. 2, 1789, opis urzędów](https://archive.org/details/10000859bsb/page/n92/mode/1up) · DE  
+11. [J. F. Goldbeck, Vollständige Topographie…, cz. 2, 1789, opis urzędów](https://archive.org/details/10000859bsb/page/n92/mode/1up) · DE  
    S. 77: dobra Hammerstein hrabiego Unruha, 17 miejscowości i 123 dymy, wśród wsi Wernershof. — Tekst rozpoznany maszynowo · XII 2026
 
-11. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen, Neidenburg 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) · DE  
+12. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen, Neidenburg 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) · DE  
    S. 498–499: „Hammerstein und Wehnershoff”; drewniany kościół z 1818 roku zbudowany mimo protestu pastora ze Schönau. — Odczyt ze skanu · XII 2026
 
-12. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1864 (10 II 1864)](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79) · DE  
+13. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1864 (10 II 1864)](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79) · DE  
    S. 49 (paginacja słabo czytelna): dary dla kościoła filialnego w Wehnershof: Ruhnke, Andreas Gehnke, wdowa Roth, Ruddatz. — Odczyt ze skanu · XII 2026
 
-13. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1867 (4 I 1867)](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=47) · DE  
+14. [Öffentlicher Anzeiger, dodatek do Amtsblatt Marienwerder, 1863, nr 24](https://archive.org/details/pbc.gda.pl.Nr_24_1_74772) · DE  
+   Nr 70: licytacja zagrody chałupniczej wdowy Caroline Damitz w Wehnershof, 24 IX 1863, wycena 550 talarów. — Tekst rozpoznany maszynowo · XII 2026
+
+15. [Öffentlicher Anzeiger, dodatek do Amtsblatt Marienwerder, 1863, nr 18](https://archive.org/details/pbc.gda.pl.Nr_18_1_74759) · DE  
+   Nr 63: Friederike Trieglaff z d. Hentel wyłącza wspólność majątku z mężem, 30 III 1863. — Tekst rozpoznany maszynowo · XII 2026
+
+16. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1867 (4 I 1867)](https://www.digitale-sammlungen.de/de/view/bsb10014939?page=47) · DE  
    Zmiana granic: działki przechodzą między gminą Wehnershof, dobrami Hammerstein i Dickhof; wśród właścicieli Friedrich Wehner. — Tekst rozpoznany maszynowo · XII 2026
 
-14. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Danzig 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) · DE  
+17. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Danzig 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) · DE  
    S. 146–147, nr 316: 1757,64 morgi, 117 budynków, 52 domy, 535 mieszkańców (507 ewangelików, 22 katolików). — Odczyt ze skanu · XII 2026
 
-15. [Wykaz przepełnionych szkół ludowych w Prusach, 1883](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) · DE  
+18. [Wykaz przepełnionych szkół ludowych w Prusach, 1883](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) · DE  
    Powiat Schlochau: jednoklasowa szkoła ewangelicka w Wehnershof, 176 dzieci. — Tekst rozpoznany maszynowo · XII 2026
 
-16. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271) · DE  
+19. [Amtsblatt des Reichs-Postamts, 1884](https://www.digitale-sammlungen.de/de/view/bsb11501998?page=164) · DE  
+   Agencja pocztowa w Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
+
+20. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271) · DE  
    S. 163: urzędowe włączenie Thielengutu, Zanderbrück i leśniczówek do kościoła w Wehnershof. — Odczyt ze skanu · XII 2026
 
-17. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) · DE  
+21. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1887](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=487) · DE  
+   Od 1 września telegraf przy agencji pocztowej w Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
+
+22. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) · DE  
    S. 162–163, nr 82: 772 ha, 88 domów, 774 mieszkańców; Petershof i Thielengut jako części gminy. — Odczyt ze skanu · XII 2026
 
-18. [Deutsche Gemeinde-Zeitung, 1888, nr 8](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) · DE  
+23. [Deutsche Gemeinde-Zeitung, 1888, nr 8](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) · DE  
    S. 50: gmina uznana w 1882 roku za niezdolną do świadczeń i najuboższą w powiecie; podatki 707 ewangelików. — Odczyt ze skanu · XII 2026
 
-19. [Danziger Zeitung, X 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690464) · DE  
+24. [Danziger Zeitung, X 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690464) · DE  
    Sąd rozjemczy: robotnik Martin Becker, złamana noga przy układaniu pni 1 III 1886, obniżona renta. — Tekst rozpoznany maszynowo · XII 2026
 
-20. [Konitzer Tageblatt, 1887](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84390) · DE  
+25. [Konitzer Tageblatt, 1887](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84390) · DE  
    Kościół w Wehnershof grozi zawaleniem, gmina „notorycznie” należy do najuboższych w powiecie; zgoda na kolektę w całej prowincji. — Tekst rozpoznany maszynowo · XII 2026
 
-21. [Konitzer Tageblatt, II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) · DE  
+26. [Konitzer Tageblatt, wiosna 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84979) · DE  
+   Pomoc prowincji dla powiatu w roku 1888/89, w tym na bruk ulicy wiejskiej w Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
+
+27. [Konitzer Tageblatt, II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) · DE  
    Zapowiedź procesu: Louis Böhm z Hammersteinu i rzeźnik Gustav Zahrt z Wehnershof, 26 II – 2 III. — Tekst rozpoznany maszynowo · XII 2026
 
-22. [Konitzer Tageblatt, 1 III 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84938) · DE  
+28. [Konitzer Tageblatt, 1 III 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84938) · DE  
    Proces: sklep, który Zahrt chciał otworzyć, i grypsy pisane do niego z więzienia. — Tekst rozpoznany maszynowo · XII 2026
 
-23. [Konitzer Tageblatt, 2 III 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939) · DE  
+29. [Konitzer Tageblatt, 2 III 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939) · DE  
    Proces: rewizja w gospodarstwie Zahrta, rozprute posłanie w kołysce. — Tekst rozpoznany maszynowo · XII 2026
 
-24. [Konitzer Tageblatt, 3 III 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940) · DE  
+30. [Konitzer Tageblatt, 3 III 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940) · DE  
    Wyrok z 1 III: Böhm 2 lata i 9 miesięcy ciężkiego więzienia, Zahrt uniewinniony. — Tekst rozpoznany maszynowo · XII 2026
 
-25. [Konitzer Tageblatt, X 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85161) · DE  
+31. [Konitzer Tageblatt, X 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85161) · DE  
    Ogłoszenie z 25 X 1889: Ernestine Goldemann zrywa zaręczyny z Herrmannem Altmannem z Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
 
-26. [Sprawozdanie towarzystwa Gustawa Adolfa, 1895](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104) · DE  
+32. [Sprawozdanie towarzystwa Gustawa Adolfa, 1895](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104) · DE  
    S. 100–101: „Besonders traurig sieht es aus in Wehnershof”: spróchniałe ściany, chwiejąca się wieża, empora na słupkach. — Odczyt ze skanu · XII 2026
 
-27. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+33. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
    S. 158–159, nr 82: 771,7 ha, 90 domów, 817 mieszkańców; Petershof i Thielengut. — Odczyt ze skanu · XII 2026
 
-28. [Der Gesellige, 15 IX 1898, nr 216](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) · DE  
+34. [Der Gesellige, VII 1898, nr 165](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221) · DE  
+   Nauczyciel Baumann z Wehnershof mówi, jak służyć gminie poza szkołą. — Tekst rozpoznany maszynowo · XII 2026
+
+35. [Der Gesellige, 15 IX 1898, nr 216](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) · DE  
    Poświęcenie kościoła 13 września: pochód od szkoły, pożegnalne kazanie w starym kościele, uczta w szkole. — Odczyt ze skanu · XII 2026
 
-29. [Der Gesellige, 20 X 1898, nr 246](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307) · DE  
+36. [Der Gesellige, 20 X 1898, nr 246](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307) · DE  
    Syn kradnie oszczędności matki i siostry, schowane w piecu w Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
 
-30. [Wykaz odznaczeń nauczycieli, 1898](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=173) · DE  
+37. [Wykaz odznaczeń nauczycieli, 1898](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=173) · DE  
    15 sierpnia: Gustav Baumann, nauczyciel w Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
 
-31. [Wykład H. Conwentza o cisie, 1898, w sprawozdaniu towarzystwa antropologicznego](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78) · DE  
+38. [Der Gesellige, Graudenz, XI 1897, nr 266](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_266_264807) · DE  
+   Połączenia listonosza pieszego z agencją pocztową w Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
+
+39. [Der Gesellige, Graudenz, X 1900, nr 241](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919) · DE  
+   Kamienne młotki z Bergelau, Dickhof i Wehnershof dla muzeum w Gdańsku. — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Wykład H. Conwentza o cisie, 1898, w sprawozdaniu towarzystwa antropologicznego](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78) · DE  
    S. 64: wieńce z cisu na trumnach i grobach we wsi Wehnershof, gałązki kładzione na zmarłych. — Odczyt ze skanu · XII 2026
 
-32. [Lachtin, Der Ausbau des forstfiskalischen Wegenetzes in der Schlochauer und Tucheler Heide, Zeitschrift für Bauwesen, r. 69, 1919](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up) · DE  
+41. [Der Gesellige, 18 IV 1900, nr 89](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_089_260188) · DE  
+   Ogłoszenie: szynk istniejący 42 lata do sprzedania z powodu śmierci; Altmann, Wehnershof b. Hammerstein. — Tekst rozpoznany maszynowo · XII 2026
+
+42. [Lachtin, Der Ausbau des forstfiskalischen Wegenetzes in der Schlochauer und Tucheler Heide, Zeitschrift für Bauwesen, r. 69, 1919](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up) · DE  
    Szp. 144–145: żelbetowy most na drodze Hammerstein–Wehnershof, zdjęcie (Abb. 8). — Odczyt ze skanu · XII 2026
 
-33. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+43. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
    S. 114–115, nr 85: 93 domy, 708 mieszkańców; część gminy: Thielengut. — Odczyt ze skanu · XII 2026
 
-34. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, wyd. 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+44. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, wyd. 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
    Kreis Schlochau, nr 85: 776,8 ha, 100 domów, 675 mieszkańców. — Odczyt ze skanu · XII 2026
 
-35. [F. Römer, Bericht über floristische Untersuchungen im Kreise Schlochau im Juli 1907, Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, r. 49, 1908](https://archive.org/details/schriften484919071908phys) · DE  
+45. [F. Römer, Bericht über floristische Untersuchungen im Kreise Schlochau im Juli 1907, Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, r. 49, 1908](https://archive.org/details/schriften484919071908phys) · DE  
    S. 242–246: autor przenosi się 10 lipca do Wehnershof i spisuje rośliny lasów, pól i ulicy wiejskiej. — Tekst rozpoznany maszynowo · XII 2026
 
-36. [Spis abonentów telefonicznych okręgów wschodnich, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) · DE  
+46. [Spis abonentów telefonicznych okręgów wschodnich, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) · DE  
    Wehnershof: jeden numer, młyn w Zimmermühl. — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Spis szkół Marchii Granicznej, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) · DE  
+47. [Spis szkół Marchii Granicznej, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) · DE  
    S. 78, nr 447, pod nazwą Wehnersdorf: szkoła ewangelicka, 3 klasy, 92 dzieci, dwaj nauczyciele. — Odczyt ze skanu · XII 2026
 
-38. [Głos Pomorza, 25 II 1985, nr 47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) · PL  
+48. [Głos Pomorza, 25 II 1985, nr 47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) · PL  
    Wspomnienie walk: 3. Gwardyjska Brygada Pancerna, Olszanowo – Międzybórz – Brzezie. — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Głos Słupski, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+49. [Głos Słupski, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz wyzwalania miejscowości: Międzybórz 27 II. — Tekst rozpoznany maszynowo · XII 2026
 
-40. [R. Drozd, „Słupskie Studia Historyczne” 5, 1997](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) · PL  
+50. [R. Drozd, „Słupskie Studia Historyczne” 5, 1997](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) · PL  
    S. 236–238, tabela 1: Międzybórz, 23 rodziny polskie i 70 ukraińskich, 14 IX 1947. — Opracowanie wtórne · odczyt XII 2026
 
-41. [Głos Słupski, V 1966, nr 116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66162) · PL  
+51. [Głos Słupski, V 1966, nr 116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66162) · PL  
    Zdun z Międzyborza szuka ucznia. — Tekst rozpoznany maszynowo · XII 2026
 
-42. [W. Trzcińska, reportaż, Głos Słupski, 5 VI 1971, nr 156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066) · PL  
+52. [W. Trzcińska, reportaż, Głos Słupski, 5 VI 1971, nr 156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066) · PL  
    Spór o klub „Ruchu” w Międzyborzu. — Tekst rozpoznany maszynowo · XII 2026
 
-43. [P. Furtak, „Wieś między borami. Miejscowość, która nie zginie”, Dziennik Człuchowski, 23 III 2001, nr 12](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578) · PL  
+53. [P. Furtak, „Wieś między borami. Miejscowość, która nie zginie”, Dziennik Człuchowski, 23 III 2001, nr 12](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578) · PL  
    Całostronicowy opis wsi. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Dziennik Człuchowski, 28 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
+54. [Dziennik Człuchowski, 28 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
    Spór o szkołę, przegląd roku. — Tekst rozpoznany maszynowo · XII 2026
 
-45. [Dziennik Człuchowski, 18 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67379) · PL  
+55. [Dziennik Człuchowski, 18 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67379) · PL  
    Wynik referendum z 13 I 2002. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Dziennik Człuchowski, 11 IV 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) · PL  
+56. [Dziennik Człuchowski, 11 IV 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) · PL  
    Szkoła w Międzyborzu, około 30 uczniów. — Tekst rozpoznany maszynowo · XII 2026
 
-47. [Dziennik Człuchowski, 4 XI 2005, nr 43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) · PL  
+57. [Dziennik Człuchowski, 4 XI 2005, nr 43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) · PL  
    Arsen w ujęciu wody. — Tekst rozpoznany maszynowo · XII 2026
 
-48. [Dziennik Człuchowski, 25 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967) · PL  
+58. [Dziennik Człuchowski, 25 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967) · PL  
    Bilans akcji dowożenia wody. — Tekst rozpoznany maszynowo · XII 2026
 
-49. [Dziennik Człuchowski, 8 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632) · PL  
+59. [Dziennik Człuchowski, 8 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632) · PL  
    Sześćdziesięciolecie szkoły i zjazd absolwentów. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Dziennik Człuchowski, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
+60. [Dziennik Człuchowski, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
    Parafie greckokatolickie w powiecie; nabożeństwa w Międzyborzu od 1969 roku. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Dziennik Człuchowski, 25 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82632) · PL  
+61. [Dziennik Człuchowski, 25 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82632) · PL  
    Druga Noc Kupały w Międzyborzu. — Tekst rozpoznany maszynowo · XII 2026
 
-52. [Raport o stanie Gminy Rzeczenica za 2025 rok](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) · PL  
+62. [Raport o stanie Gminy Rzeczenica za 2025 rok](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) · PL  
    S. 7–8: 317 mieszkańców wsi i 421 mieszkańców sołectwa na 31 XII 2025. — Sprawdzono ze źródłem · XII 2026
 
-53. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+63. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802: Wenershof z oznaczeniem T.O. (Theerofen, piec smolny). Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-54. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Trzy opracowania podają trzy różne daty powstania wsi. Najstarszych dokumentów nie widzieliśmy, więc żadnej z nich nie potwierdzamy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Opracowania podają różne daty powstania wsi. Najstarszy zapis, który sami przeczytaliśmy, pochodzi z 1710 roku. Zapisu z 1664 roku nie widzieliśmy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
