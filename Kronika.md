@@ -50,6 +50,12 @@ Dzieje kościoła w książce z 1890 roku. [12](https://archive.org/details/d
 
 Na dzwonie z 1833 roku obok nazwiska pastora stało: „drobni gospodarze z Wehnershof”. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Wehnershoff”, czyli szkoła wiejska w Międzyborzu. [79](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Osiem lat później egzamin na nauczyciela zdał chłopak stąd, Johann Gabriel Dahlke.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [79](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Szósty na liście
 
 5 listopada 1831 roku urząd w Gdańsku ogłosił, kto zdał egzamin w seminarium w Malborku i może uczyć w szkołach elementarnych. Szósty na liście był Johann Gabriel Dahlke z Międzyborza. [69](https://www.digitale-sammlungen.de/de/view/bsb10694663?page=995) To pierwszy nauczyciel rodem ze wsi, którego znamy. Gdzie uczył, nie wiemy.
@@ -277,6 +283,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **ok. 1800** — Mapa zaznacza piec smolny. [63](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 **1818** — Budowa drewnianego kościoła. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
+
+**1823** — Szkoła w Międzyborzu zamawia kronikę wydaną w Królewcu. [79](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
 **5 XI 1831** — Johann Gabriel Dahlke może uczyć w szkołach. [69](https://www.digitale-sammlungen.de/de/view/bsb10694663?page=995)
 
@@ -754,6 +762,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Dziennik Bałtycki, dodatek człuchowski, 26 VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82360) · PL  
    Noc Kupały w Międzyborzu: „Serenada” śpiewa po polsku i ukraińsku, wianki ze świecami na rzece Białej. — Tekst rozpoznany maszynowo · XII 2026
+
+79. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
+   S. XXXI: „Die Dorfschule zu Wehnershoff”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
