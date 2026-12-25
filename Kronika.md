@@ -50,6 +50,10 @@ Dzieje kościoła w książce z 1890 roku. [12](https://archive.org/details/d
 
 Na dzwonie z 1833 roku obok nazwiska pastora stało: „drobni gospodarze z Wehnershof”. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
+### Szósty na liście
+
+5 listopada 1831 roku urząd w Gdańsku ogłosił, kto zdał egzamin w seminarium w Malborku i może uczyć w szkołach elementarnych. Szósty na liście był Johann Gabriel Dahlke z Międzyborza. [69](https://www.digitale-sammlungen.de/de/view/bsb10694663?page=995) To pierwszy nauczyciel rodem ze wsi, którego znamy. Gdzie uczył, nie wiemy.
+
 ### Żona gospodarza pilnuje swego
 
 Friederike Trieglaff była żoną miejscowego gospodarza. Miała nad sobą kuratora, czyli ktoś inny zarządzał jej sprawami. W 1863 roku kuratelę zniesiono. 30 marca stanęła przed sądem i oświadczyła, że nie chce wspólnego majątku z mężem. [15](https://archive.org/details/pbc.gda.pl.Nr_18_1_74759)
@@ -96,6 +100,16 @@ Wiadomość o podatkach w niemieckiej gazecie dla gmin. [23](https://www.digit
 
 1 marca 1886 roku robotnik Martin Becker złamał nogę przy układaniu pni. Ponad dwa lata dostawał pełną rentę. Potem przyłapano go kilka razy na kradzieży drewna, a świadkowie mówili, że chodzi bez laski. Lekarz obejrzał jego stopy. Na tej podobno bezużytecznej były takie same odciski jak na zdrowej. Rentę obcięto o połowę. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690464)
 
+### Sąd przyjeżdża do lasu
+
+W sprawach o las sąd z [Czarnego](https://adamzorib.github.io/czarne/miasto/) przyjeżdżał na miejsce. Urzędowe spisy nazywają to „Forstgerichtstag”, dzień sądu leśnego. W 1884 roku odbywał się w Thielengut, zaraz za rzeczką. [71](https://www.digitale-sammlungen.de/de/view/bsb11634420?page=417) W 1900 roku spis podaje już Międzybórz. [72](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16)
+
+![Dni sądowe](assets/sadlesny1900.webp)
+
+Wśród wsi, do których jeździł sąd, jest Wehnershof z dopiskiem „Forstgerichtstag”. Spis miejscowości z 1900 roku. [72](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16)
+
+Inne sądy z okolicy też wyjeżdżały do wsi. W spisie z 1900 roku jednak tylko przy Międzyborzu, jednym w całej prowincji, dopisano słowo „leśny”. [72](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16) Sądzono tu pewnie głównie kradzieże drewna. Jak często przyjeżdżał sędzia, nie wiemy.
+
 ### Rzeźnik przed sądem
 
 Zimą 1889 roku sąd w Chojnicach sądził szewca z Czarnego, który ukrył majątek przed wierzycielami. Wśród oskarżonych o pomoc był rzeźnik Gustav Zahrt z Międzyborza. Urzędnik z żandarmem szukał u niego pewnego dokumentu. Przyszli w nocy. Przeszukali wszystko. Rozpruli nawet pościel w kołysce jego dziecka. Nic nie znaleźli. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939)
@@ -140,6 +154,16 @@ Kilka tygodni wcześniej okradziono matkę i siostrę Theodora Freitaga. Trzyma
 
 Od 1884 roku wieś miała pocztę, a od 1887 telegraf. [19](https://www.digitale-sammlungen.de/de/view/bsb11501998?page=164) [21](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=487) W 1897 roku listonosz wychodził stąd pieszo o piątej rano, a drugi raz po południu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_266_264807)
 
+### Pięćdziesiąt beczek smoły
+
+27 lipca 1897 roku w gazecie z Grudziądza ukazało się ogłoszenie. Siefert, który mieszkał poza zwartą wsią, miał na sprzedaż „50 Tonnen Theer”, pewnie pięćdziesiąt beczek smoły. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n7)
+
+![„50 Tonnen Theer”](assets/smola1897.webp)
+
+Ogłoszenie Sieferta z Wehnershof, 27 lipca 1897 roku. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n7)
+
+Trzymał ją w beczkach po nafcie. Każda kosztowała 26 marek, z odbiorem na stacji w [Białym Borze](https://adamzorib.github.io/bialy-bor/). [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n7) Czy sam ją wypalał, nie napisał. Minęło prawie dwieście lat od dokumentu, który pierwszy wspomina tutejsze piece. [3](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
 ### Co może nauczyciel
 
 W lipcu 1898 roku nauczyciel Baumann mówił kolegom w Rzeczenicy, jak służyć wsi także po lekcjach. Wymienił dobre książki, śpiew, kasy pożyczkowe, sady i pszczoły, pomoc biednym i radę w chorobie. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221)
@@ -147,6 +171,14 @@ W lipcu 1898 roku nauczyciel Baumann mówił kolegom w Rzeczenicy, jak służ
 ### Kamienne młotki
 
 W 1900 roku inspektor szkolny Lettau wysłał do muzeum w Gdańsku kamienne młotki znalezione w Międzyborzu i dwóch innych wsiach. Były gładko wypolerowane, a niektóre bardzo zużyte. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919) Ludzie byli tu więc na długo przed smolarzem Wehnerem.
+
+### Podejrzany o dwie żony
+
+W sierpniu 1900 roku policja dostała list gończy za robotnikiem Gottliebem Albertem Hinzem. Urodził się w Międzyborzu 5 listopada 1856 roku, a ostatnio mieszkał w Neuenburgu, pewnie w Nowem nad Wisłą. Prokurator z Grudziądza zarzucał mu bigamię, czyli to, że ożenił się drugi raz, choć pierwsze małżeństwo trwało. [73](https://www.digitale-sammlungen.de/de/view/bsb12048432?page=303) Czy go złapano i czy był winny, nie wiemy.
+
+![List gończy](assets/hinz1900.webp)
+
+Poszukiwany robotnik Hinz, urodzony w Wehnershof. Sierpień 1900 roku. [73](https://www.digitale-sammlungen.de/de/view/bsb12048432?page=303)
 
 ### Szczyt i spadek
 
@@ -164,6 +196,8 @@ Szkoła w pruskim wykazie, tu pod nazwą Wehnersdorf. [47](https://archive.org/
 
 10 lipca 1907 roku wprowadził się tu na jakiś czas przyrodnik Fritz Römer. Stąd wychodził w okoliczne lasy i spisywał rośliny. Zajrzał też na wiejską ulicę. Zanotował na niej dwa gatunki przetacznika, a przy polach żyta obcą trawę, która się tu zadomowiła. [45](https://archive.org/details/schriften484919071908phys)
 
+Kilka lat wcześniej wieś trafiła do innej książki o przyrodzie. Zoolog Georg Rörig sprawdzał, czym żywią się ptaki drapieżne. Zajrzał do żołądków 784 myszołowów. Resztki królika znalazł tylko w trzynastu. Dwa z tych trzynastu ptaków zastrzelono tego samego dnia, 16 czerwca, właśnie w Międzyborzu. Uczony domyślał się, że kilka dni wcześniej ktoś polował tu na króliki. [74](https://archive.org/details/studienberdiewi00rrgoog/page/n78)
+
 ### Most z betonu
 
 W czasie pierwszej wojny światowej przy leśnej drodze z Czarnego do wsi stał już nowy most z żelbetu. Kosztował około 17 tysięcy marek. Zaraz po budowie popękały poręcze. Naprawiono je, a one pękły znowu. [42](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up)
@@ -180,6 +214,8 @@ Przed wojną było tu 59 gospodarstw mniejszych niż pięć hektarów. Z samej 
 
 25 lutego o jedenastej ruszył w tę stronę radziecki korpus pancerny. Według artykułu z 1985 roku oddział majora Sorokina zajął wieś „zdecydowanym atakiem”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Kalendarz w innej gazecie podał datę 27 lutego. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
+Niemiecki Czerwony Krzyż szukał po wojnie dwóch mężczyzn ze wsi, którzy służyli w Volkssturmie. Tak nazywały się oddziały, do których pod koniec wojny wcielano cywilów. Rolnik Franz Gehrke miał 49 lat. Ostatni raz wiedziano o nim w lutym 1945 roku w Szczecinku. Pracownik leśny Ernst Klüdtke miał 41 lat. Po nim ostatni ślad jest z marca. [75](https://archive.org/details/vc-vermiss)
+
 ## 1945–1989 · Swojacy z tych samych stron
 
 ### Ludwikowo, potem Międzybórz
@@ -189,6 +225,10 @@ Przez chwilę po wojnie wieś nazywała się Ludwikowo. W 1946 roku ogłoszono
 ### Siedemdziesiąt rodzin
 
 W 1947 roku w akcji „Wisła” wojsko wysiedliło Ukraińców i Łemków z południowego wschodu Polski. Część trafiła tutaj. We wrześniu 1947 roku mieszkały w Międzyborzu 23 rodziny polskie i 70 ukraińskich, czyli trzy na cztery. [50](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10) Od 1969 roku w miejscowym kościele odprawiano także nabożeństwa greckokatolickie. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+
+### Scena w Miastku
+
+Dziewiętnaście lat po wysiedleniu wieś miała najpewniej własny ukraiński zespół. Na niedzielę 8 maja 1966 roku zapowiedziano w Miastku przegląd takich zespołów z całego województwa. Zgłosiło się siedem, wśród nich teatralne, muzyczne i chóry. Gazeta wymieniła trzy miejscowości: Międzybórz, Bobolice i Biały Bór. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) Co zagrali albo zaśpiewali, nie wiemy.
 
 ### Klub czy sklep?
 
@@ -210,7 +250,7 @@ W marcu 2001 roku gazeta napisała o Międzyborzu długi artykuł pod tytułe
 
 W 2001 roku gmina postanowiła wozić starsze dzieci do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). 3 września autobus przyjechał i odjechał pusty. Rodzice przez kilka dni nie puszczali dzieci. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) W styczniu 2002 roku odbyło się referendum o odwołanie rady gminy. Zagłosowało za mało osób, by było ważne. Najwięcej, proporcjonalnie, poszło w Międzyborzu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67379)
 
-Młodsze klasy zostały na miejscu. W 2003 roku uczyło się w nich trzydzieścioro dzieci. Zimą jeździły na kulig saniami ciągniętymi przez konie, a potem piekły kiełbaski przy ognisku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2006 roku szkoła obchodziła sześćdziesiąte urodziny. Przyjechało ponad 250 dawnych uczniów, niektórzy z Ameryki. Dostali książkę o swojej szkole. Napisała ją absolwentka, siostra zakonna Oksana. Na zjazd przyszła też Karolina Wilczyk. Pracowała w tej szkole 46 lat, a kierowała nią 29. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+Młodsze klasy zostały na miejscu. W ferie zimowe 2002 roku w budynku zrobiono wreszcie toalety. Wcześniej dzieci wychodziły na dwór, także zimą. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) W 2003 roku w młodszych klasach uczyło się trzydzieścioro dzieci. Zimą jeździły na kulig saniami ciągniętymi przez konie, a potem piekły kiełbaski przy ognisku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2006 roku szkoła obchodziła sześćdziesiąte urodziny. Przyjechało ponad 250 dawnych uczniów, niektórzy z Ameryki. Dostali książkę o swojej szkole. Napisała ją absolwentka, siostra zakonna Oksana. Na zjazd przyszła też Karolina Wilczyk. Pracowała w tej szkole 46 lat, a kierowała nią 29. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
 
 ### Dwadzieścia jeden dni
 
@@ -218,7 +258,9 @@ Jesienią 2005 roku w wiejskiej studni wykryto arsen. Ujęcie zamknięto. „T
 
 ### Wianki na rzece
 
-W czerwcu 2010 roku odbyła się tu druga Noc Kupały. „Aż żal puścić je z prądem rzeki”, napisała gazeta o wiankach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82632) Piętnaście lat później gmina nadal wymieniała to święto wśród swoich imprez. Pod koniec 2025 roku wieś miała 317 mieszkańców. [62](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7)
+W czerwcu 2009 roku wieś świętowała Noc Kupały. Zespół „Serenada” śpiewał po polsku i po ukraińsku. Był też konkurs na wianek. Wygrali gospodarze. Potem wszyscy poszli nad rzekę Białą, a dziewczęta puściły na wodę wianki z zapalonymi świecami. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82360)
+
+Rok później odbyła się tu druga Noc Kupały. „Aż żal puścić je z prądem rzeki”, napisała gazeta o wiankach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82632) Piętnaście lat później gmina nadal wymieniała to święto wśród swoich imprez. Pod koniec 2025 roku wieś miała 317 mieszkańców. [62](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7)
 
 ## Kalendarium
 
@@ -236,6 +278,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1818** — Budowa drewnianego kościoła. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
 
+**5 XI 1831** — Johann Gabriel Dahlke może uczyć w szkołach. [69](https://www.digitale-sammlungen.de/de/view/bsb10694663?page=995)
+
 **1833** — Dzwon od „drobnych gospodarzy”. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
 **30 III 1863** — Friederike Trieglaff nie chce wspólnego majątku z mężem. [15](https://archive.org/details/pbc.gda.pl.Nr_18_1_74759)
@@ -247,6 +291,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1883** — Jedna klasa, 176 dzieci. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48)
 
 **1884** — Wieś ma pocztę. [19](https://www.digitale-sammlungen.de/de/view/bsb11501998?page=164)
+
+**1884** — Sąd leśny zjeżdża do Thielengut. [71](https://www.digitale-sammlungen.de/de/view/bsb11634420?page=417)
 
 **9 III 1886** — Leśnicy z okolicy należą na stałe do tutejszego kościoła. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271)
 
@@ -262,6 +308,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1895** — 817 mieszkańców. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
+**27 VII 1897** — Siefert sprzedaje pięćdziesiąt beczek smoły. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n7)
+
 **VII 1898** — Nauczyciel Baumann mówi, jak służyć wsi. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221)
 
 **11 VIII 1898** — Kradzież pieniędzy schowanych w piecu. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
@@ -269,6 +317,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 IX 1898** — Poświęcenie nowego kościoła. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276)
 
 **1900** — Kamienne młotki jadą do muzeum w Gdańsku. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919)
+
+**14 VIII 1900** — List gończy za robotnikiem Hinzem. [73](https://www.digitale-sammlungen.de/de/view/bsb12048432?page=303)
 
 **10 VII 1907** — Przyrodnik Römer wprowadza się do wsi. [45](https://archive.org/details/schriften484919071908phys)
 
@@ -279,6 +329,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1946** — Ludwikowo zostaje Międzyborzem. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
 **14 IX 1947** — 23 rodziny polskie i 70 ukraińskich. [50](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=10)
+
+**8 V 1966** — Zapowiedź występu w Miastku. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213)
 
 **1969** — Pierwsze nabożeństwa greckokatolickie w kościele. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
@@ -291,6 +343,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **jesień 2005** — Arsen w wodzie. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964)
 
 **2006** — Sześćdziesiąt lat szkoły. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+
+**VI 2009** — Wianki ze świecami na rzece Białej. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82360)
 
 **VI 2010** — Druga Noc Kupały. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82632)
 
@@ -333,6 +387,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Pastor Loeck** — podpisany na dzwonie z 1833 roku
 
+**Johann Gabriel Dahlke** — nauczyciel rodem ze wsi, 1831 rok
+
 **Ruhnke i Andreas Gehnke** — chałupnik i gospodarz, ofiarodawcy z 1863 roku
 
 **Wdowa Roth** — podarowała kościołowi dwie świece
@@ -349,11 +405,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Gustav Baumann** — nauczyciel i organista, odznaczony w 1898 roku
 
+**Siefert** — sprzedawał smołę w 1897 roku
+
 **Theodor Freitag** — skazany za kradzież pieniędzy matki i siostry
 
 **Hugo Conwentz** — przyrodnik, opisał wieńce z cisu
 
 **Fritz Römer** — przyrodnik, mieszkał tu latem 1907 roku
+
+**Franz Gehrke i Ernst Klüdtke** — rolnik i pracownik leśny, zaginieni w 1945 roku
 
 **Teofila i Piotr Markiewiczowie** — prowadzili klub „Ruchu” w 1971 roku
 
@@ -664,6 +724,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+69. [Amtsblatt der Regierung zu Danzig, XII 1831, s. 646](https://www.digitale-sammlungen.de/de/view/bsb10694663?page=995) · DE  
+   Seminarzyści, którzy zdali egzamin nauczycielski w Malborku; nr 6: Johann Gabriel Dahlke z Wehnershof koło Hammerstein; Gdańsk, 5 XI 1831. — Odczyt ze skanu · XII 2026
+
+70. [Der Gesellige, Graudenz, 27 VII 1897, nr 173](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n7) · DE  
+   Ogłoszenie: Siefert, Wehnershof Abbau, sprzedaje „50 Tonnen Theer” w beczkach po nafcie, po 26 marek, z odbiorem na stacji w Białym Borze. — Odczyt ze skanu · XII 2026
+
+71. [Jahrbuch der preussischen Gerichtsverfassung 16, 1884, s. 405](https://www.digitale-sammlungen.de/de/view/bsb11634420?page=417) · DE  
+   Spis miejsc urzędowania sądów: Thielengut (Forstgerichtstag), sąd w Hammerstein. Tak samo w roczniku 1896. — Odczyt ze skanu · XII 2026
+
+72. [Verzeichniss sämmtlicher Ortschaften in der Provinz Westpreussen, 1900](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16) · DE  
+   Sesje wyjazdowe sądów: z Hammerstein do Wehnershof (Forstgerichtstag). — Odczyt ze skanu · XII 2026
+
+73. [Deutsches Fahndungsblatt, 20 VIII 1900, s. 1193](https://www.digitale-sammlungen.de/de/view/bsb12048432?page=303) · DE  
+   Poz. 1 w dziale Marienwerder: robotnik Gottlieb Albert Hinz, ur. 5 XI 1856 w Wehnershof, poszukiwany za bigamię; Graudenz, 14 VIII 1900. — Odczyt ze skanu · XII 2026
+
+74. [G. Rörig, Studien über die wirtschaftliche Bedeutung der insektenfressenden Vögel, Berlin 1903, s. 68](https://archive.org/details/studienberdiewi00rrgoog/page/n78) · DE  
+   Badanie żołądków 784 myszołowów; dwa zastrzelono 16 czerwca w Wehnershof, oba miały w żołądku resztki królika. — Odczyt ze skanu · XII 2026
+
+75. [Lista zaginionych niemieckiego Czerwonego Krzyża, tom VC, s. 20 (Volkssturm powiatu Schlochau)](https://archive.org/details/vc-vermiss) · DE  
+   Franz Gehrke, rolnik, ur. 2 XI 1895, i Ernst Klüdtke, pracownik leśny, ur. 21 VII 1903, obaj z Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
+
+76. [Głos Słupski, 7–8 V 1966, nr 109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) · PL  
+   Zapowiedź: 8 maja w Miastku przegląd ukraińskich zespołów amatorskich, m.in. z Międzyborza, Bobolic i Białego Boru. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Dziennik Bałtycki, dodatek człuchowski, 15 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) · PL  
+   Toalety w szkole w Międzyborzu zrobione w ferie; wcześniej dzieci wychodziły na dwór. — Tekst rozpoznany maszynowo · XII 2026
+
+78. [Dziennik Bałtycki, dodatek człuchowski, 26 VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82360) · PL  
+   Noc Kupały w Międzyborzu: „Serenada” śpiewa po polsku i ukraińsku, wianki ze świecami na rzece Białej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
