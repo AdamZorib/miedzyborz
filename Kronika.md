@@ -214,7 +214,7 @@ Przed wojną było tu 59 gospodarstw mniejszych niż pięć hektarów. Z samej 
 
 25 lutego o jedenastej ruszył w tę stronę radziecki korpus pancerny. Według artykułu z 1985 roku oddział majora Sorokina zajął wieś „zdecydowanym atakiem”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Kalendarz w innej gazecie podał datę 27 lutego. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-Niemiecki Czerwony Krzyż szukał po wojnie dwóch mężczyzn ze wsi, którzy służyli w Volkssturmie. Tak nazywały się oddziały, do których pod koniec wojny wcielano cywilów. Rolnik Franz Gehrke miał 49 lat. Ostatni raz wiedziano o nim w lutym 1945 roku w Szczecinku. Pracownik leśny Ernst Klüdtke miał 41 lat. Po nim ostatni ślad jest z marca. [75](https://archive.org/details/vc-vermiss)
+Niemiecki Czerwony Krzyż szukał po wojnie trzech mężczyzn ze wsi, którzy służyli w Volkssturmie. Tak nazywały się oddziały, do których pod koniec wojny wcielano cywilów. Rolnicy Hermann Albrecht i Franz Gehrke mieli 56 i 49 lat. Ostatni raz wiedziano o nich w lutym 1945 roku w Szczecinku. Pracownik leśny Ernst Klüdtke miał 41 lat. Po nim ostatni ślad jest z marca. [75](https://archive.org/details/vc-vermiss)
 
 ## 1945–1989 · Swojacy z tych samych stron
 
@@ -744,7 +744,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Badanie żołądków 784 myszołowów; dwa zastrzelono 16 czerwca w Wehnershof, oba miały w żołądku resztki królika. — Odczyt ze skanu · XII 2026
 
 75. [Lista zaginionych niemieckiego Czerwonego Krzyża, tom VC, s. 20 (Volkssturm powiatu Schlochau)](https://archive.org/details/vc-vermiss) · DE  
-   Franz Gehrke, rolnik, ur. 2 XI 1895, i Ernst Klüdtke, pracownik leśny, ur. 21 VII 1903, obaj z Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
+   Hermann Albrecht, rolnik, ur. 11 V 1888 („Wenershof”), Franz Gehrke, rolnik, ur. 2 XI 1895, i Ernst Klüdtke, pracownik leśny, ur. 21 VII 1903, wszyscy z Wehnershof. — Tekst rozpoznany maszynowo · XII 2026
 
 76. [Głos Słupski, 7–8 V 1966, nr 109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) · PL  
    Zapowiedź: 8 maja w Miastku przegląd ukraińskich zespołów amatorskich, m.in. z Międzyborza, Bobolic i Białego Boru. — Tekst rozpoznany maszynowo · XII 2026
