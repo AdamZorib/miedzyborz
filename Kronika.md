@@ -86,6 +86,14 @@ Mniej więcej od 1858 roku działał też szynk. W 1900 roku wystawiono go na
 
 ## 1871–1892 · Tysiąc procent podatku
 
+### Czterej z kopalni „Hansa”
+
+Latem 1873 roku czterech młodych mężczyzn z Międzyborza pojechało do Zagłębia Ruhry. Dostali pracę w kopalni „Hansa” w Huckarde koło Dortmundu. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKVCOHMIJ34WLXQRQBSZZCLAMHK3ZCEB?issuepage=2) Ich obrońca mówił później, że chcieli pracą własnych rąk zarobić więcej niż w domu. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LCMO2YO3UYYRNTQBNYWXPHDRML3BM4QC?issuepage=2)
+
+15 lutego 1874 roku w gospodzie w Huckarde był bal zapustny. Około wpół do jedenastej wieczorem trzej z nich napadli na drodze innych górników. Jeden z zaatakowanych wpadł do rowu. Ktoś z napastników przeszukał mu kieszenie. Około jedenastej wszyscy czterej weszli do gospody z ciężkimi żelaznymi prętami. Bili mężczyzn, kobiety i dzieci. Rannych było wielu. Dróżnik kolejowy Heinrich Koppe zmarł sześć dni później. Dlaczego to zrobili, sąd do końca nie ustalił. Jeden ze świadków słyszał, że któregoś z nich wcześniej wyrzucono z sali. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LCMO2YO3UYYRNTQBNYWXPHDRML3BM4QC?issuepage=2) [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKVCOHMIJ34WLXQRQBSZZCLAMHK3ZCEB?issuepage=2)
+
+We wrześniu przed sąd w Hamm przyszło około pięćdziesięciu świadków. Oskarżeni mówili, że ich z kimś pomylono, i brali Boga na świadka. Sąd im nie uwierzył. Andreas Meyer dostał 12 lat ciężkiego więzienia, August Udke 10, Johann Kohls 7, a Friedrich Lüder 4 lata. Trzej pierwsi odpowiadali też za rozbój. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LCMO2YO3UYYRNTQBNYWXPHDRML3BM4QC?issuepage=2) Czy wrócili potem do Międzyborza, nie wiemy.
+
 ### „Najuboższa w biednym powiecie”
 
 W 1882 roku władze powiatu uznały Międzybórz za najuboższą gminę całego powiatu. A powiat i tak uchodził za biedny. 707 ewangelików płaciło 267 marek podatku państwowego. Do tego dochodziły 2692 marki innych opłat: na gminę, powiat, szkołę, od ziemi i od domów. Dziesięć razy tyle. Sprawa trafiła do gazet, gdy urząd kazał zamknąć walący się kościół i zbudować nowy. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) Kilka lat później prowincja dopłaciła do brukowania wiejskiej ulicy. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84979)
@@ -403,6 +411,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1863** — Narzuta, haft i dwie świece. [13](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79)
 
 **1871** — 516 mieszkańców w 55 domach. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+**15 II 1874** — Napad na bal w Huckarde. Skazano za niego czterech ludzi z Międzyborza. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LCMO2YO3UYYRNTQBNYWXPHDRML3BM4QC?issuepage=2)
 
 **1883** — Jedna klasa, 176 dzieci. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48)
 
@@ -1023,6 +1033,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 14 III 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N6FNSNYVOYRS2YTKHJJIGJJ7SFUKBYJ5?issuepage=13) · DE  
    S. 13, rejestr handlowy, A 169: Albert Sydow, handel bydłem hodowlanym i rzeźnym w Międzyborzu. — Odczyt ze skanu · XII 2026
+
+118. [Dortmunder Zeitung, 1 X 1874](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LCMO2YO3UYYRNTQBNYWXPHDRML3BM4QC?issuepage=2) · DE  
+   S. 2: proces w Hamm, słowa obrońcy i wyrok. Wieś nazwano „Wehmershoff”. — Odczyt ze skanu · XII 2026
+
+119. [Passauer Tagblatt, 17 X 1874](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKVCOHMIJ34WLXQRQBSZZCLAMHK3ZCEB?issuepage=2) · DE  
+   S. 2: ten sam proces. Wieś nazwano „Wehmersdorf”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
