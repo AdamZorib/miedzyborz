@@ -298,6 +298,8 @@ W sierpniu 2001 roku gazeta napisała o nim pod tytułem „Rezerwaty mało z
 
 Dziewiętnaście lat po wysiedleniu wieś miała najpewniej własny ukraiński zespół. Na niedzielę 8 maja 1966 roku zapowiedziano w Miastku przegląd takich zespołów z całego województwa. Zgłosiło się siedem, wśród nich teatralne, muzyczne i chóry. Gazeta wymieniła trzy miejscowości: Międzybórz, Bobolice i Biały Bór. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) Co zagrali albo zaśpiewali, nie wiemy.
 
+Latem 1966 roku jeździło po województwie kino z Warszawy. Wysłało je na swoje dziesięciolecie Ukraińskie Towarzystwo Społeczno-Kulturalne. Do Międzyborza miało przyjechać 4 sierpnia. Wiozło kolorowy film po ukraińsku, „Cienie zapomnianych przodków”. Taki jest prawdziwy tytuł. [107](https://pl.wikipedia.org/wiki/Cienie_zapomnianych_przodk%C3%B3w_(film)) Gazeta przekręciła go i napisała „niezapomnianych”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Miało też „Krzyżaków” i rosyjskie filmy dla młodzieży. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Czy kino dojechało i co pokazało w Międzyborzu, nie wiemy.
+
 ### Uczeń do pieców
 
 Dawna wieś pieców smolnych miała po wojnie swojego zduna. W 1966 roku Michał Waszczur szukał przez gazetę ucznia do zawodu. Wymagał siedmiu klas. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66162)
@@ -314,13 +316,21 @@ Prawie wszyscy przyjechali tu po wojnie z tych samych stron. „Swojacy”, ale
 
 W marcu 2001 roku gazeta napisała o Międzyborzu długi artykuł pod tytułem „Miejscowość, która nie zginie”. Ponad połowa mieszkańców była wyznania greckokatolickiego. Dach kościoła, w którym modlili się jedni i drudzy, naprawili wspólnie. Szkoda tylko, że przy okazji zniknęło bocianie gniazdo. Gdy miano zamknąć ośrodek zdrowia, mieszkańcy sami znaleźli lekarzy. Łatwo jednak nie było. Prawie połowa ludzi nie miała pracy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578)
 
+W 2009 roku proboszcz z Czarnego wyliczał, co zmieniono w kościele w Międzyborzu, odkąd w 1991 roku objął parafię. Oprócz dachu była to posadzka, marmurowy ołtarz, ambona i tabernakulum. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461)
+
 ### Pusty autobus
 
 W 2001 roku gmina postanowiła wozić starsze dzieci do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). 3 września autobus przyjechał i odjechał pusty. Rodzice przez kilka dni nie puszczali dzieci. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) W styczniu 2002 roku odbyło się referendum o odwołanie rady gminy. Zagłosowało za mało osób, by było ważne. Najwięcej, proporcjonalnie, poszło w Międzyborzu. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67379)
 
-Młodsze klasy zostały na miejscu. W ferie zimowe 2002 roku w budynku zrobiono wreszcie toalety. Wcześniej dzieci wychodziły na dwór, także zimą. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) W 2003 roku w młodszych klasach uczyło się trzydzieścioro dzieci. Zimą jeździły na kulig saniami ciągniętymi przez konie, a potem piekły kiełbaski przy ognisku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2006 roku szkoła obchodziła sześćdziesiąte urodziny. Przyjechało ponad 250 dawnych uczniów, niektórzy z Ameryki. Dostali książkę o swojej szkole. Napisała ją absolwentka, siostra zakonna Oksana. Na zjazd przyszła też Karolina Wilczyk. Pracowała w tej szkole 46 lat, a kierowała nią 29. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
+Młodsze klasy zostały na miejscu. W ferie zimowe 2002 roku w budynku zrobiono wreszcie toalety. Wcześniej dzieci wychodziły na dwór, także zimą. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) W 2003 roku w młodszych klasach uczyło się trzydzieścioro dzieci. Zimą jeździły na kulig saniami ciągniętymi przez konie, a potem piekły kiełbaski przy ognisku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545) W 2006 roku szkoła obchodziła sześćdziesiąte urodziny. Przyjechało ponad 250 dawnych uczniów, niektórzy z Ameryki. Dostali książkę o swojej szkole. Napisała ją absolwentka, siostra zakonna Oksana. Na zjazd przyszła też Karolina Wilczyk. Pracowała w tej szkole 46 lat, a kierowała nią 29. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632) W październiku 2006 roku gmina podsumowała w płatnym tekście w gazecie cztery lata swojej pracy. W Międzyborzu wymieniono dach szkoły i świetlicy, a w części szkoły urządzono gabinet lekarski. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
 W roku szkolnym 2024/2025 gmina miała szkoły tylko w Rzeczenicy i [Pieniężnicy](https://adamzorib.github.io/pienieznica/). W Międzyborzu zostało przedszkole. Chodziło do niego dziesięcioro dzieci. [98](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=63) Kiedy zamknięto szkołę, nie ustaliliśmy. W 2009 roku miał w niej być jeszcze lokal wyborczy. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82356)
+
+### Dalmatyńczyk w kajaku
+
+W sierpniu 2003 roku w Międzyborzu zaczął się piąty spływ „Z Husarią po Czernicy”. Popłynęło około dwustu osób, a chętnych było więcej. W piątek rano autobusy woziły ich nad rzekę w kilku turach. Pod mostem w Międzyborzu było za mało wody. Żeby go minąć, trzeba było wysiąść z kajaka. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74579)
+
+Niektórzy zabrali psy. Jeden dalmatyńczyk płynął ze swoją panią. Kajakarze zrobili w trzy dni ponad czterdzieści kilometrów Czernicą, Białą i Gwdą. Skończyli w niedzielę koło elektrowni wodnej w Węgorzewie. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74579)
 
 ### Dwadzieścia jeden dni
 
@@ -331,6 +341,12 @@ Jesienią 2005 roku w wiejskiej studni wykryto arsen. Ujęcie zamknięto. „T
 W 2006 roku radni zgodzili się sprzedać grekokatolikom działkę pod świątynię. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81581) Budowa ruszyła w 2009 roku. [95](https://web.archive.org/web/20160305013006/http://www.cerkiew.net.pl/Wiadomosci/wiadomoscjedna.php?polaczenie=wiad_1355480069) Część prac parafianie robili sami, a płacili za nią głównie ze składek. [94](https://web.archive.org/web/20120101011143/http://www.cerkiew.net.pl/index.php?glowna=wsparcie_budowa_miedzyborz&cerkiew=cerkiew) Dzieci i młodzież z parafii nagrały płytę z kolędami „Wstawajte”. Cały zysk szedł na cerkiew. W grudniu 2012 roku płyta miała już drugie wydanie. [95](https://web.archive.org/web/20160305013006/http://www.cerkiew.net.pl/Wiadomosci/wiadomoscjedna.php?polaczenie=wiad_1355480069)
 
 W lipcu 2015 roku nową cerkiew poświęcił biskup Włodzimierz Juszczak. [96](https://cerkiew.net.pl/kazania/kazanie-wladyki-wlodzimierza-juszczaka-w-miedzyborzu-na-poswiecenie-nowej-cerkwi-parafialnej/) Jeszcze w czasie budowy diecezja pisała, że własna świątynia była marzeniem tutejszej wspólnoty „od dziesiątków lat”. [95](https://web.archive.org/web/20160305013006/http://www.cerkiew.net.pl/Wiadomosci/wiadomoscjedna.php?polaczenie=wiad_1355480069)
+
+### Rzut wałkiem do sołtysa
+
+W sierpniu 2009 roku gazeta napisała, że Międzybórz wygrał turniej sołectw gminy Rzeczenica. Odbył się w [Olszanowie](https://adamzorib.github.io/olszanowo/). Drużyny przeciągały ciągnik na linie, toczyły oponę i rzucały snopkiem. Był też „rzut wałkiem do sołtysa”. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452)
+
+W grudniu 2009 roku gazeta napisała, że gmina dostała ponad 3 miliony złotych na kanalizację w Międzyborzu. Cała budowa miała kosztować ponad 5 milionów 300 tysięcy złotych. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) Kiedy ją skończono, nie ustaliliśmy.
 
 ### Świetlica z siłownią
 
@@ -436,6 +452,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 V 1966** — Zapowiedź występu w Miastku. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213)
 
+**4 VIII 1966** — Na ten dzień zapowiedziano kino z ukraińskimi filmami. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200)
+
 **1969** — Według gazety zaczynają się nabożeństwa greckokatolickie. Urzędnicy podawali rok 1960. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) [91](https://czasopisma.upjp2.edu.pl/textusetstudia/article/download/3998/3839)
 
 **VI 1971** — Reportaż o klubie „Ruchu”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066)
@@ -444,6 +462,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 IX 2001** — Autobus odjeżdża pusty. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
+**VIII 2003** — W Międzyborzu zaczyna się spływ dwustu kajakarzy. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74579)
+
 **jesień 2005** — Arsen w wodzie. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964)
 
 **2006** — Sześćdziesiąt lat szkoły. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632)
@@ -451,6 +471,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2009** — Zaczyna się budowa cerkwi. [95](https://web.archive.org/web/20160305013006/http://www.cerkiew.net.pl/Wiadomosci/wiadomoscjedna.php?polaczenie=wiad_1355480069)
 
 **VI 2009** — Wianki ze świecami na rzece Białej. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82360)
+
+**VIII 2009** — Gazeta: Międzybórz wygrał turniej sołectw. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452)
 
 **30 I 2010** — Otwarcie świetlicy po remoncie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
@@ -945,6 +967,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [Deutscher Reichsanzeiger, 27 XII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQIWYP3V4VRHKCEPFH7AYY46SGY3MZF4?issuepage=6) · DE  
    S. 6: uznanie Maxa Müllera za zmarłego — Odczyt ze skanu · XII 2026
+
+106. [Głos Koszaliński / Głos Słupski, 31 VII 1966, nr 181 (4317)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) · PL  
+   S. 9: trasa kina objazdowego Ukraińskiego Towarzystwa Społeczno-Kulturalnego, Międzybórz 4 sierpnia. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Wikipedia, „Cienie zapomnianych przodków”](https://pl.wikipedia.org/wiki/Cienie_zapomnianych_przodk%C3%B3w_(film)) · PL  
+   Ukraiński film z 1964 roku, reżyser Siergiej Paradżanow. — Opracowanie wtórne · odczyt XII 2026
+
+108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82461) · PL  
+   S. 8: rozmowa z proboszczem parafii w Czarnem o remontach od 1991 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 VIII 2003, nr 34 (251)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74579) · PL  
+   S. 6: „Chłodno, mokro, ale przyjemnie”, V spływ „Z Husarią po Czernicy”. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+   S. 28: gmina Rzeczenica o swoich inwestycjach z lat 2002–2006 (tekst płatny). — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452) · PL  
+   S. 6: „Międzybórz wygrał turniej sołectw”. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
+   S. 7: dotacja na kanalizację w Międzyborzu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
