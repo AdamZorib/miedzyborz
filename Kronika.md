@@ -52,7 +52,7 @@ Na dzwonie z 1833 roku obok nazwiska pastora stało: „drobni gospodarze z W
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Wehnershoff”, czyli szkoła wiejska w Międzyborzu. [81](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Osiem lat później egzamin na nauczyciela zdał chłopak stąd, Johann Gabriel Dahlke.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Wehnershoff”, czyli szkoła wiejska w Międzyborzu. [81](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Osiem lat później egzamin na nauczyciela zdał chłopak stąd, Johann Gabriel Dahlke. [71](https://www.digitale-sammlungen.de/de/view/bsb10694663?page=995)
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [81](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
@@ -138,7 +138,7 @@ Początek dokumentu, który podpisano 20 stycznia i 9 marca 1886 roku. [20](ht
 
 ### Rzeźnik przed sądem
 
-Zimą 1889 roku sąd w Chojnicach sądził szewca z Czarnego, który ukrył majątek przed wierzycielami. Wśród oskarżonych o pomoc był rzeźnik Gustav Zahrt z Międzyborza. Urzędnik z żandarmem szukał u niego pewnego dokumentu. Przyszli w nocy. Przeszukali wszystko. Rozpruli nawet pościel w kołysce jego dziecka. Nic nie znaleźli. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939)
+Zimą 1889 roku sąd w Chojnicach sądził Louisa Böhma, szewca z Czarnego, który ukrył majątek przed wierzycielami. Wśród oskarżonych o pomoc był rzeźnik Gustav Zahrt z Międzyborza. Urzędnik z żandarmem szukał u niego pewnego dokumentu. Przyszli w nocy. Przeszukali wszystko. Rozpruli nawet pościel w kołysce jego dziecka. Nic nie znaleźli. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939)
 
 Szewc pisał do Zahrta tajne liściki z więzienia. Straż je przejęła. 1 marca późnym wieczorem zapadł wyrok. Szewc dostał prawie trzy lata ciężkiego więzienia. Zahrta uniewinniono. [28](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84938) [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940)
 
@@ -155,26 +155,6 @@ Szewc pisał do Zahrta tajne liściki z więzienia. Straż je przejęła. 1 mar
 ![„Szczególnie smutno jest w Wehnershof”](assets/kosciol1895.webp)
 
 Sprawozdanie towarzystwa, które wspierało biedne parafie. [32](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104)
-
-### Zielone na zawsze
-
-W lasach wokół Czarnego rosły cisy. Przyrodnik Hugo Conwentz zapisał w 1898 roku zwyczaj, który znalazł „szczególnie we wsi Wehnershof”. Trumny i groby zdobiono wieńcami z cisu. Małe gałązki kładziono także na zmarłych. W starym kościele wieńce miały wisieć na pamiątkę po tych, którzy odeszli. [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78) Dziś w okolicy jest rezerwat cisów. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578)
-
-![Wieńce z cisu](assets/cis1898.webp)
-
-Hugo Conwentz o zwyczajach w okolicy Czarnego. [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
-
-### Ze śpiewem do nowego
-
-Na budowę zbierano pieniądze w kościołach całej prowincji. [25](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84390) 13 września 1898 roku dzieci i cała wieś poszły ze śpiewem od szkoły do starego kościoła. Pożegnał go pastor Below, który służył tu prawie dziesięć lat wcześniej. Potem wszyscy przeszli do nowego. Było dwunastu duchownych. Nauczyciel i organista dostał order, a obiad podano w szkole. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) Ten kościół stoi do dziś, jest teraz katolicki. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
-
-![Od szkoły do starego kościoła](assets/poswiecenie1898.webp)
-
-Relacja z 13 września. Nauczyciel nazywał się Baumann, nie „Ballmann”. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) [37](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=173)
-
-### Pieniądze w piecu
-
-Kilka tygodni wcześniej okradziono matkę i siostrę Theodora Freitaga. Trzymały oszczędności, 52 marki i 60 fenigów, w blaszance w piecu. Złodziej wszedł po drabinie przez strych. Nikt go nie widział, ale poszlaki były mocne. Sąd uznał, że był to sam Theodor, i dał mu rok więzienia. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
 
 ### Piąta rano
 
@@ -196,9 +176,31 @@ Ogłoszenie Sieferta z Wehnershof, 27 lipca 1897 roku. [72](https://archive.or
 
 Trzymał ją w beczkach po nafcie. Każda kosztowała 26 marek, z odbiorem na stacji w [Białym Borze](https://adamzorib.github.io/bialy-bor/). [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n7) Czy sam ją wypalał, nie napisał. Minęło prawie dwieście lat od dokumentu, który pierwszy wspomina tutejsze piece. [3](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
+### Zielone na zawsze
+
+W lasach wokół Czarnego rosły cisy. Przyrodnik Hugo Conwentz zapisał w 1898 roku zwyczaj, który znalazł „szczególnie we wsi Wehnershof”. Trumny i groby zdobiono wieńcami z cisu. Małe gałązki kładziono także na zmarłych. W starym kościele wieńce miały wisieć na pamiątkę po tych, którzy odeszli. [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78) Dziś w okolicy jest rezerwat cisów. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67578)
+
+![Wieńce z cisu](assets/cis1898.webp)
+
+Hugo Conwentz o zwyczajach w okolicy Czarnego. [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
+
+### Ze śpiewem do nowego
+
+Na budowę zbierano pieniądze w kościołach całej prowincji. [25](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84390) 13 września 1898 roku dzieci i cała wieś poszły ze śpiewem od szkoły do starego kościoła. Pożegnał go pastor Below, który służył tu prawie dziesięć lat wcześniej. Potem wszyscy przeszli do nowego. Było dwunastu duchownych. Nauczyciel i organista dostał order, a obiad podano w szkole. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) Ten kościół stoi do dziś, jest teraz katolicki. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
+
+![Od szkoły do starego kościoła](assets/poswiecenie1898.webp)
+
+Relacja z 13 września. Nauczyciel nazywał się Baumann, nie „Ballmann”. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276) [37](https://www.digitale-sammlungen.de/de/view/bsb12022882?page=173)
+
+### Pieniądze w piecu
+
+Kilka tygodni wcześniej okradziono matkę i siostrę Theodora Freitaga. Trzymały oszczędności, 52 marki i 60 fenigów, w blaszance w piecu. Złodziej wszedł po drabinie przez strych. Nikt go nie widział, ale poszlaki były mocne. Sąd uznał, że był to sam Theodor, i dał mu rok więzienia. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+
 ### Co może nauczyciel
 
 W lipcu 1898 roku nauczyciel Baumann mówił kolegom w Rzeczenicy, jak służyć wsi także po lekcjach. Wymienił dobre książki, śpiew, kasy pożyczkowe, sady i pszczoły, pomoc biednym i radę w chorobie. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221)
+
+W październiku 1917 roku nauczyciel główny Baumann z Międzyborza dostał Order Korony czwartej klasy. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KAEAX7THNOSS5Q2X4WJW6CHX5FP54TAK?issuepage=1) To najpewniej ten sam człowiek. Uczył tu już w 1887 roku, więc był we wsi co najmniej trzydzieści lat. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
 ### Kamienne młotki
 
@@ -258,10 +260,6 @@ W czasie pierwszej wojny światowej przy leśnej drodze z Czarnego do wsi sta�
 
 Most przez Zahnefließ, dziś Czernicę, przy leśnej drodze z Czarnego. [42](https://archive.org/details/dbc.wroc.pl.37175/page/n79/mode/1up)
 
-### Szparagi na piasku
-
-Przed wojną było tu 59 gospodarstw mniejszych niż pięć hektarów. Z samej ziemi nikt by nie wyżył, więc mężczyźni pracowali w lesie. Sadzono kartofle, żyto i owies. Niektórzy próbowali nawet szparagów. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein)
-
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 174 wpisy z miejscem Wehnershof w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Wehnersdorf. To 143 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 34 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [82](https://doi.org/10.5281/zenodo.18330751)
@@ -289,6 +287,10 @@ Cała wiadomość z Piły o pożarze, berlińska gazeta z 17 kwietnia 1929 r
 Lüdtke próbował wynieść rzeczy z płonącego domu i ciężko się poparzył. Gazeta z Hamburga wątpiła, czy przeżyje. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ES4CLR27LICSHXKHJSC4RUXWV4UBGUFX?issuepage=4) Co było z nim dalej, nie wiemy.
 
 Gazety napisały „Wehnersdorf” zamiast Wehnershof. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSFCQN552NYA2FNGR2ZHALPUXVVVNY52?issuepage=6) To Międzybórz. W tym samym roku sąd w Czarnem użył obu nazw naraz, kiedy wpisywał do rejestru rozwiązanie tutejszej kasy: kasa „Wehnershof” we wsi „Wehnersdorf”. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5UZWVNHUJ47BYW3KX4GHQ75BOU3DLPCR?issuepage=18)
+
+### Szparagi na piasku
+
+Przed drugą wojną światową było tu 59 gospodarstw mniejszych niż pięć hektarów. Z samej ziemi nikt by nie wyżył, więc mężczyźni pracowali w lesie. Sadzono kartofle, żyto i owies. Niektórzy próbowali nawet szparagów. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein)
 
 ### Dwaj handlarze bydła
 
@@ -459,6 +461,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1912** — Ladwig z Międzyborza tonie w stawie młyna w Przyrzeczu. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 34 nazwiskach słowo „nie żyje”. [82](https://doi.org/10.5281/zenodo.18330751)
+
+**X 1917** — Order dla nauczyciela Baumanna. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KAEAX7THNOSS5Q2X4WJW6CHX5FP54TAK?issuepage=1)
 
 **11 II 1920** — Powstaje kasa oszczędności i pożyczek. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5IZDVYK66MJPYPDAO4JQO6YMZNOGZPOB?issuepage=44)
 
@@ -671,7 +675,7 @@ Tędy szło się do miasta. Dalej w lesie zbudowano betonowy most. [9](http://m
 
 Międzybórz, bis 1945 Wehnershof, entstand aus einem Teerofen im königlichen Wald. Der Name geht wohl auf einen Teerbrenner Wehner zurück. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) 1789 hieß der Ort noch „Wernershoff oder Theerofen“. [10](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=398)
 
-1818 bauten mehrere Bauern gegen den Protest des Pfarrers in Schönau eine kleine Holzkirche. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) 1888 galt Wehnershof als ärmste Gemeinde des Kreises. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) Der Turm der alten Kirche wackelte bei jedem Glockenzug. Am 13. September 1898 wurde die neue Kirche eingeweiht. [32](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104) [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276)
+1818 bauten mehrere Bauern gegen den Protest des Pfarrers in Schönau eine kleine Holzkirche. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) 1882 erklärte der Kreisausschuss Wehnershof zur ärmsten Gemeinde des Kreises. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) Der Turm der alten Kirche wackelte bei jedem Glockenzug. Am 13. September 1898 wurde die neue Kirche eingeweiht. [32](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104) [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_216_259276)
 
 Särge und Gräber schmückte man hier mit Kränzen aus Eibe. [40](https://www.digitale-sammlungen.de/de/view/bsb12021943?page=78)
 
@@ -1039,6 +1043,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 119. [Passauer Tagblatt, 17 X 1874](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKVCOHMIJ34WLXQRQBSZZCLAMHK3ZCEB?issuepage=2) · DE  
    S. 2: ten sam proces. Wieś nazwano „Wehmersdorf”. — Odczyt ze skanu · XII 2026
+
+120. [Deutscher Reichsanzeiger, 24 X 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KAEAX7THNOSS5Q2X4WJW6CHX5FP54TAK?issuepage=1) · DE  
+   S. 1: lista odznaczonych, wśród nich nauczyciel główny Baumann z Wehnershof — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
