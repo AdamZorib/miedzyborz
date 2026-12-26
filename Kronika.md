@@ -523,7 +523,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1818 | 183 | 25 domów. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html) |
-| przed 1867 | 535 | Sama wieś, 52 domy. 507 ewangelików, 22 katolików, 6 innych. Druk z 1868 roku. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) |
+| 1864 | 535 | Sama wieś, 52 domy. 507 ewangelików, 22 katolików, 6 innych. Druk z 1868 roku. [17](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n231/mode/1up) |
 | 1867 | 518 | Sama wieś. W Thielengucie osobno 53 osoby. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 516 | Sama wieś, 55 domów. W Thielengucie osobno 37 osób. 493 ewangelików, 17 katolików, 6 Żydów. [66](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 774 | 88 domów. 691 ewangelików, 68 katolików, 15 Żydów. [22](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
