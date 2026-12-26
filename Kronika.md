@@ -86,14 +86,6 @@ Mniej więcej od 1858 roku działał też szynk. W 1900 roku wystawiono go na
 
 ## 1871–1892 · Tysiąc procent podatku
 
-### 176 dzieci w jednej klasie
-
-W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedną klasę i 176 uczniów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) Pomogło, choć niewiele. Cztery lata później klasy były trzy, a nauczycieli dwóch: Gustav Baumann i młody Otto Bartz. Dzieci było już dwieście. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) W 1900 roku wieś miała trzy posady nauczycieli. [90](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560)
-
-### Jeden dzień więzienia
-
-6 lutego 1885 roku sąd w Czarnem skazał robotnika Andreasa Papenflußa na jeden dzień więzienia. Minęło ponad siedem miesięcy, a kary nadal nie wykonano. 24 września sąd ogłosił w urzędowej gazecie, że Papenfluß uciekł albo się ukrywa. Ostatnio przebywał w Międzyborzu. Należało go aresztować i odstawić do najbliższego więzienia. [84](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1289) Za co go skazano, ogłoszenie nie mówi.
-
 ### „Najuboższa w biednym powiecie”
 
 W 1882 roku władze powiatu uznały Międzybórz za najuboższą gminę całego powiatu. A powiat i tak uchodził za biedny. 707 ewangelików płaciło 267 marek podatku państwowego. Do tego dochodziły 2692 marki innych opłat: na gminę, powiat, szkołę, od ziemi i od domów. Dziesięć razy tyle. Sprawa trafiła do gazet, gdy urząd kazał zamknąć walący się kościół i zbudować nowy. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) Kilka lat później prowincja dopłaciła do brukowania wiejskiej ulicy. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84979)
@@ -101,6 +93,24 @@ W 1882 roku władze powiatu uznały Międzybórz za najuboższą gminę całeg
 ![„Najuboższa gmina”](assets/podatki1888.webp)
 
 Wiadomość o podatkach w niemieckiej gazecie dla gmin. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70)
+
+### 176 dzieci w jednej klasie
+
+W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedną klasę i 176 uczniów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) Pomogło, choć niewiele. Cztery lata później klasy były trzy, a nauczycieli dwóch: Gustav Baumann i młody Otto Bartz. Dzieci było już dwieście. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) W 1900 roku wieś miała trzy posady nauczycieli. [90](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560)
+
+### Sąd przyjeżdża do lasu
+
+W sprawach o las sąd z [Czarnego](https://adamzorib.github.io/czarne/miasto/) przyjeżdżał na miejsce. Urzędowe spisy nazywają to „Forstgerichtstag”, dzień sądu leśnego. W 1884 roku odbywał się w Thielengut, zaraz za rzeczką. [73](https://www.digitale-sammlungen.de/de/view/bsb11634420?page=417) W 1900 roku spis podaje już Międzybórz. [74](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16)
+
+![Dni sądowe](assets/sadlesny1900.webp)
+
+Wśród wsi, do których jeździł sąd, jest Wehnershof z dopiskiem „Forstgerichtstag”. Spis miejscowości z 1900 roku. [74](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16)
+
+Inne sądy z okolicy też wyjeżdżały do wsi. W spisie z 1900 roku jednak tylko przy Międzyborzu, jednym w całej prowincji, dopisano słowo „leśny”. [74](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16) Sądzono tu pewnie głównie kradzieże drewna. Jak często przyjeżdżał sędzia, nie wiemy.
+
+### Jeden dzień więzienia
+
+6 lutego 1885 roku sąd w Czarnem skazał robotnika Andreasa Papenflußa na jeden dzień więzienia. Minęło ponad siedem miesięcy, a kary nadal nie wykonano. 24 września sąd ogłosił w urzędowej gazecie, że Papenfluß uciekł albo się ukrywa. Ostatnio przebywał w Międzyborzu. Należało go aresztować i odstawić do najbliższego więzienia. [84](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1289) Za co go skazano, ogłoszenie nie mówi.
 
 ### Leśnicy z okolicy
 
@@ -113,16 +123,6 @@ Początek dokumentu, który podpisano 20 stycznia i 9 marca 1886 roku. [20](ht
 ### Odcisk na pięcie
 
 1 marca 1886 roku robotnik Martin Becker złamał nogę przy układaniu pni. Ponad dwa lata dostawał pełną rentę. Potem przyłapano go kilka razy na kradzieży drewna, a świadkowie mówili, że chodzi bez laski. Lekarz obejrzał jego stopy. Na tej podobno bezużytecznej były takie same odciski jak na zdrowej. Rentę obcięto o połowę. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690464)
-
-### Sąd przyjeżdża do lasu
-
-W sprawach o las sąd z [Czarnego](https://adamzorib.github.io/czarne/miasto/) przyjeżdżał na miejsce. Urzędowe spisy nazywają to „Forstgerichtstag”, dzień sądu leśnego. W 1884 roku odbywał się w Thielengut, zaraz za rzeczką. [73](https://www.digitale-sammlungen.de/de/view/bsb11634420?page=417) W 1900 roku spis podaje już Międzybórz. [74](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16)
-
-![Dni sądowe](assets/sadlesny1900.webp)
-
-Wśród wsi, do których jeździł sąd, jest Wehnershof z dopiskiem „Forstgerichtstag”. Spis miejscowości z 1900 roku. [74](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16)
-
-Inne sądy z okolicy też wyjeżdżały do wsi. W spisie z 1900 roku jednak tylko przy Międzyborzu, jednym w całej prowincji, dopisano słowo „leśny”. [74](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16) Sądzono tu pewnie głównie kradzieże drewna. Jak często przyjeżdżał sędzia, nie wiemy.
 
 ### Pieniądze z gór
 
