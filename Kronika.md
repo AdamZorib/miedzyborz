@@ -88,7 +88,7 @@ Mniej więcej od 1858 roku działał też szynk. W 1900 roku wystawiono go na
 
 ### 176 dzieci w jednej klasie
 
-W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedną klasę i 176 uczniów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) Pomogło, choć niewiele. Cztery lata później klasy były trzy, a nauczycieli dwóch: Gustav Baumann i młody Otto Bartz. Dzieci było już dwieście. [65](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
+W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedną klasę i 176 uczniów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) Pomogło, choć niewiele. Cztery lata później klasy były trzy, a nauczycieli dwóch: Gustav Baumann i młody Otto Bartz. Dzieci było już dwieście. [65](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) W 1900 roku wieś miała trzy posady nauczycieli. [88](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560)
 
 ### Jeden dzień więzienia
 
@@ -839,6 +839,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [„Die Presse”, Toruń, nr 299, XII 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5) · DE  
    Wiadomość z Czarnego z 17 grudnia: Ladwig z Wehnersdorf utonął w stawie młyna Matza w Zimmermühle — Odczyt ze skanu · XII 2026
+
+88. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 484, powiat Schlochau, nr 86: Wehnershof, wyznanie ewangelickie, trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
