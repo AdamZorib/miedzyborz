@@ -308,7 +308,7 @@ W kwietniu 1937 roku sąd wpisał do rejestru firmę Karla Bukowskiego. Prowad
 
 25 lutego o jedenastej ruszył w tę stronę radziecki korpus pancerny. Według artykułu z 1985 roku oddział majora Sorokina zajął wieś „zdecydowanym atakiem”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Kalendarz w innej gazecie podał datę 27 lutego. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-Niemiecki Czerwony Krzyż szukał po wojnie trzech mężczyzn ze wsi, którzy służyli w Volkssturmie. Tak nazywały się oddziały, do których pod koniec wojny wcielano cywilów. Rolnicy Hermann Albrecht i Franz Gehrke mieli 56 i 49 lat. Ostatni raz wiedziano o nich w lutym 1945 roku w Szczecinku. Pracownik leśny Ernst Klüdtke miał 41 lat. Po nim ostatni ślad jest z marca. [77](https://archive.org/details/vc-vermiss)
+Niemiecki Czerwony Krzyż szukał po wojnie trzech mężczyzn ze wsi, którzy służyli w Volkssturmie. Tak nazywały się oddziały, do których pod koniec wojny wcielano cywilów. Rolnicy Hermann Albrecht i Franz Gehrke mieli 56 i 49 lat. Ostatni raz wiedziano o nich w lutym 1945 roku w Szczecinku. Pracownik leśny Ernst Klüdtke miał 41 lat. Ostatnia wiadomość o nim jest z marca, z miejsca zapisanego jako „Wehnersdorf”. Tak nazywały wieś także gazety, więc to najpewniej Międzybórz. [77](https://archive.org/details/vc-vermiss) [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSFCQN552NYA2FNGR2ZHALPUXVVVNY52?issuepage=6)
 
 ## 1945–1989 · Swojacy z tych samych stron
 
