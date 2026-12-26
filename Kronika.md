@@ -270,6 +270,22 @@ W lutym 1920 roku powstała w Międzyborzu kasa oszczędności i pożyczek. 
 
 Max Müller, robotnik urodzony w Międzyborzu w 1890 roku, zaginął na wojnie 7 października 1914 roku, w walce pod miejscowością Woyswily. W 1927 roku o uznanie go za zmarłego poprosił August Müller, inwalida z Witten w Zagłębiu Ruhry. Kim był dla Maxa, ogłoszenie nie mówi. W październiku sąd w [Czarnem](https://adamzorib.github.io/czarne/) wezwał go przez gazetę, żeby się zgłosił. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JMYNEEIJ7RG7GSM5D6756NKU2EDYCCNG?issuepage=5) Nie zgłosił się. 10 grudnia uznano go za zmarłego. Za dzień śmierci sąd przyjął 10 stycznia 1920 roku. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQIWYP3V4VRHKCEPFH7AYY46SGY3MZF4?issuepage=6) To data umowna. Max Müller zaginął ponad pięć lat wcześniej. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JMYNEEIJ7RG7GSM5D6756NKU2EDYCCNG?issuepage=5)
 
+### Ogień na dwóch końcach wsi
+
+We wtorek 16 kwietnia 1929 roku wiał silny wiatr. W domu gospodarza Hermanna Lüdtkego wybuchł pożar, podobno od uszkodzonego komina. Ludzie gasili jedno miejsce, a iskry zapaliły już następne. Spłonęło dziewięć budynków: trzy domy, trzy stodoły i trzy obory. Przepadły siano, słoma, maszyny, meble, pieniądze i część zwierząt. Mało kto był ubezpieczony. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSFCQN552NYA2FNGR2ZHALPUXVVVNY52?issuepage=6) W krótszej wiadomości, którą wydrukowało kilka gazet, stodoły są cztery. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSFCQN552NYA2FNGR2ZHALPUXVVVNY52?issuepage=6) [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DP5GBQB7T7BMMSTXDP2FPILCWY4GQOKK?issuepage=6) Straż pożarna niewiele mogła zrobić. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DP5GBQB7T7BMMSTXDP2FPILCWY4GQOKK?issuepage=6)
+
+![Pożar na obu końcach wsi](assets/u_pozar1929.webp)
+
+Cała wiadomość z Piły o pożarze, berlińska gazeta z 17 kwietnia 1929 roku. „Wehnersdorf” to Międzybórz. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSFCQN552NYA2FNGR2ZHALPUXVVVNY52?issuepage=6)
+
+Lüdtke próbował wynieść rzeczy z płonącego domu i ciężko się poparzył. Gazeta z Hamburga wątpiła, czy przeżyje. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ES4CLR27LICSHXKHJSC4RUXWV4UBGUFX?issuepage=4) Co było z nim dalej, nie wiemy.
+
+Gazety napisały „Wehnersdorf” zamiast Wehnershof. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSFCQN552NYA2FNGR2ZHALPUXVVVNY52?issuepage=6) To Międzybórz. W tym samym roku sąd w Czarnem użył obu nazw naraz, kiedy wpisywał do rejestru rozwiązanie tutejszej kasy: kasa „Wehnershof” we wsi „Wehnersdorf”. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5UZWVNHUJ47BYW3KX4GHQ75BOU3DLPCR?issuepage=18)
+
+### Dwaj handlarze bydła
+
+W kwietniu 1937 roku sąd wpisał do rejestru firmę Karla Bukowskiego. Prowadził w Międzyborzu karczmę i handlował bydłem. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=20) W marcu 1938 roku wpisał drugiego handlarza bydła z Międzyborza, Alberta Sydowa. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N6FNSNYVOYRS2YTKHJJIGJJ7SFUKBYJ5?issuepage=13)
+
 ### Luty 1945 roku
 
 25 lutego o jedenastej ruszył w tę stronę radziecki korpus pancerny. Według artykułu z 1985 roku oddział majora Sorokina zajął wieś „zdecydowanym atakiem”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Kalendarz w innej gazecie podał datę 27 lutego. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
@@ -440,7 +456,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 XII 1927** — Sąd uznaje zaginionego Maxa Müllera za zmarłego. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQIWYP3V4VRHKCEPFH7AYY46SGY3MZF4?issuepage=6)
 
+**16 IV 1929** — Pożar niszczy we wsi dziewięć budynków. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSFCQN552NYA2FNGR2ZHALPUXVVVNY52?issuepage=6)
+
 **5 IX 1929** — Kasa zostaje rozwiązana. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5UZWVNHUJ47BYW3KX4GHQ75BOU3DLPCR?issuepage=18)
+
+**7 IV 1937** — Sąd wpisuje do rejestru firmę Karla Bukowskiego, karczmarza i handlarza bydła. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=20)
 
 **25 albo 27 II 1945** — Wieś zajmuje Armia Czerwona. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -988,6 +1008,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
    S. 7: dotacja na kanalizację w Międzyborzu. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Berliner Börsen-Zeitung, 17 IV 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSFCQN552NYA2FNGR2ZHALPUXVVVNY52?issuepage=6) · DE  
+   S. 6, wiadomość z Piły z 16 IV: pożar we wsi „Wehnersdorf, Kreis Schlochau”, dziewięć budynków, ogień z domu Hermanna Lüdtkego. — Odczyt ze skanu · XII 2026
+
+114. [Hamburger Fremdenblatt, 17 IV 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ES4CLR27LICSHXKHJSC4RUXWV4UBGUFX?issuepage=4) · DE  
+   S. 4: ten sam pożar, Lüdtke ciężko poparzony przy ratowaniu rzeczy. — Odczyt ze skanu · XII 2026
+
+115. [Wilhelmsburger Zeitung, 17 IV 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DP5GBQB7T7BMMSTXDP2FPILCWY4GQOKK?issuepage=6) · DE  
+   S. 6: ten sam pożar, trzy domy i cztery stodoły z oborami, kobietom pomagali sanitariusze. — Odczyt ze skanu · XII 2026
+
+116. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 14 IV 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EQ7JY4H6HKW7GRW2766LAV4XMJ23VMY?issuepage=20) · DE  
+   S. 20, rejestr handlowy, 7 IV: Karl Bukowski, karczmarz i handlarz bydła w Międzyborzu. — Odczyt ze skanu · XII 2026
+
+117. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 14 III 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N6FNSNYVOYRS2YTKHJJIGJJ7SFUKBYJ5?issuepage=13) · DE  
+   S. 13, rejestr handlowy, A 169: Albert Sydow, handel bydłem hodowlanym i rzeźnym w Międzyborzu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
