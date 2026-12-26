@@ -220,7 +220,7 @@ Przed wojną było tu 59 gospodarstw mniejszych niż pięć hektarów. Z samej 
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 170 wpisów z miejscem Wehnershof w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Wehnersdorf. To 143 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 34 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Albert Schulz, Wilhelm Becker, Wilhelm Heldt, Paul Thom. Z 1915 roku: Wilhelm Berndt, Oskar Krüger, Karl Trabandt, Max Wienegge, Richard Koglin, Max Wehner, Karl Baumann, Aug. Sprafke, Max Kroll, August Sprafke, Friedrich Albert Wenzlaff, Johann Miedtke, Friedrich Hauth. Z 1916 roku: Karl Blank, Hermann Brauer, Albert Trabandt, Hermann Siedow, Otto Wehner. Z 1917 roku: Albert Völzke, Wilhelm Kaudt, August Braun, Albert Wehner. Z 1918 roku: Hermann Braun, Franz Lange, Albert Meyer, August Nitz, Hermann Pridöhl, Albert Sprafke, Otto Redeske. Z 1919 roku: Karl Rudnik. Przy nazwisku Albert Trabandt późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [80](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1914 roku: Albert Schulz, Wilhelm Becker, Wilhelm Heldt, Paul Thom. Z 1915 roku: Wilhelm Berndt, Oskar Krüger, Karl Trabandt, Max Wienegge, Richard Koglin, Max Wehner, Karl Baumann, Aug. Sprafke, Max Kroll, August Sprafke, Friedrich Albert Wenzlaff, Johann Miedtke, Friedrich Hauth. Z 1916 roku: Karl Blank, Hermann Brauer, Albert Trabandt, Hermann Siedow, Otto Wehner. Z 1917 roku: Albert Völzke, Wilhelm Kaudt, August Braun, Albert Wehner. Z 1918 roku: Hermann Braun, Franz Lange, Albert Meyer, August Nitz, Hermann Pridöhl, Albert Sprafke, Otto Redeske. Z 1919 roku: Karl Rudnik. Przy nazwisku Albert Trabandt późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [80](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Trzech z nich nazywało się Wehner: Max, Otto i Albert. Czy to była rodzina, listy nie mówią. [80](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -777,7 +777,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. XXXI: „Die Dorfschule zu Wehnershoff”. — Odczyt ze skanu · XII 2026
 
 80. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 170 wpisów z miejscem Wehnershof, Kreis Schlochau, 143 różne nazwiska z imieniem, 34 ze słowem „tot”. Także z przekręconą nazwą, na przykład Wehnersdorf. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 170 wpisów z miejscem Wehnershof, Kreis Schlochau, 143 różne nazwiska z imieniem, 34 ze słowem „tot”. Także z przekręconą nazwą, na przykład Wehnersdorf. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
