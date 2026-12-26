@@ -136,6 +136,8 @@ Początek dokumentu, który podpisano 20 stycznia i 9 marca 1886 roku. [20](ht
 
 27 listopada 1888 roku zebrali się ewangelicy z saskich Rudaw, którzy wspierali ubogie parafie. Z zeszłoroczną resztą mieli 336 marek. Odesłali do Lipska 291. Poprosili, żeby jedna trzecia, czyli prawie sto marek, pomogła gminie w Międzyborzu. Tyle samo przeznaczyli dla Zagrzebia. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TJRPRRSI57W5HEU4MPSV4WEEK2YG763T?issuepage=2) Ile pieniędzy naprawdę doszło, nie wiemy.
 
+W marcu 1890 roku postanowili pomóc też ewangelicy z Erfurtu. Przeznaczyli dla gminy w Międzyborzu 120 marek. Pieniądze pochodziły z zapisu, który zostawił ktoś o nazwisku Flemming. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZUOLHMZXASFUQ4ME7W7PQKGQQ4JOSM4Q?issuepage=3) Powiatu gazeta nie podała, ale innej gminy o tej nazwie nie znamy.
+
 ### Rzeźnik przed sądem
 
 Zimą 1889 roku sąd w Chojnicach sądził Louisa Böhma, szewca z Czarnego, który ukrył majątek przed wierzycielami. Wśród oskarżonych o pomoc był rzeźnik Gustav Zahrt z Międzyborza. Urzędnik z żandarmem szukał u niego pewnego dokumentu. Przyszli w nocy. Przeszukali wszystko. Rozpruli nawet pościel w kołysce jego dziecka. Nic nie znaleźli. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939)
@@ -240,6 +242,12 @@ Szkoła w pruskim wykazie, tu pod nazwą Wehnersdorf. [47](https://archive.org/
 
 10 lipca 1907 roku wprowadził się tu na jakiś czas przyrodnik Fritz Römer. Stąd wychodził w okoliczne lasy i spisywał rośliny. Zajrzał też na wiejską ulicę. Zanotował na niej dwa gatunki przetacznika, a przy polach żyta obcą trawę, która się tu zadomowiła. [45](https://archive.org/details/schriften484919071908phys)
 
+27 lipca 1907 roku berlińska gazeta wydrukowała nazwiska czytelników, którzy rozwiązali wszystkie zagadki z przedostatniego numeru. Jest wśród nich „nauczyciel Fritz Römer, Wehnershof”. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6V7AHI62GUVIKBCOMFCBFPWZAHLRYSE?issuepage=9) To najpewniej ten sam człowiek. Jakie były te zagadki, nie wiemy.
+
+![Kto rozwiązał zagadki](assets/u_roemer1907.webp)
+
+Strona z zagadkami, lipiec 1907 roku. Obok zagadki ułożonej z sylab jest lista nazwisk, a na niej „Lehrer Fritz Römer, Wehnershof”. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6V7AHI62GUVIKBCOMFCBFPWZAHLRYSE?issuepage=9)
+
 Kilka lat wcześniej wieś trafiła do innej książki o przyrodzie. Zoolog Georg Rörig sprawdzał, czym żywią się ptaki drapieżne. Zajrzał do żołądków 784 myszołowów. Resztki królika znalazł tylko w trzynastu. Dwa z tych trzynastu ptaków zastrzelono tego samego dnia, 16 czerwca, właśnie w Międzyborzu. Uczony domyślał się, że kilka dni wcześniej ktoś polował tu na króliki. [76](https://archive.org/details/studienberdiewi00rrgoog/page/n78)
 
 ### Dwaj z lasu
@@ -325,6 +333,10 @@ W sierpniu 2001 roku gazeta napisała o nim pod tytułem „Rezerwaty mało z
 Dziewiętnaście lat po wysiedleniu wieś miała najpewniej własny ukraiński zespół. Na niedzielę 8 maja 1966 roku zapowiedziano w Miastku przegląd takich zespołów z całego województwa. Zgłosiło się siedem, wśród nich teatralne, muzyczne i chóry. Gazeta wymieniła trzy miejscowości: Międzybórz, Bobolice i Biały Bór. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) Co zagrali albo zaśpiewali, nie wiemy.
 
 Latem 1966 roku jeździło po województwie kino z Warszawy. Wysłało je na swoje dziesięciolecie Ukraińskie Towarzystwo Społeczno-Kulturalne. Do Międzyborza miało przyjechać 4 sierpnia. Wiozło kolorowy film po ukraińsku, „Cienie zapomnianych przodków”. Taki jest prawdziwy tytuł. [107](https://pl.wikipedia.org/wiki/Cienie_zapomnianych_przodk%C3%B3w_(film)) Gazeta przekręciła go i napisała „niezapomnianych”. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Miało też „Krzyżaków” i rosyjskie filmy dla młodzieży. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) Czy kino dojechało i co pokazało w Międzyborzu, nie wiemy.
+
+### Uczniowie i strażacy
+
+We wrześniu 1966 roku skończył się konkurs przeciwpożarowy dla szkół z całego województwa. Zgłosiło się ponad 125 tysięcy uczniów. Wśród wyróżnionych byli uczniowie z Międzyborza i z [Rudnik](https://adamzorib.github.io/rudniki/). W całym województwie uczniowie wykonali prace społeczne warte ponad 1,2 miliona złotych. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311) Co zrobiły dzieci z Międzyborza, gazeta nie napisała.
 
 ### Uczeń do pieców
 
@@ -436,6 +448,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 X 1889** — Zerwane zaręczyny. [31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85161)
 
+**III 1890** — Ewangelicy z Erfurtu przeznaczają dla gminy 120 marek. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZUOLHMZXASFUQ4ME7W7PQKGQQ4JOSM4Q?issuepage=3)
+
 **1895** — Wieża chwieje się od dzwonu. [32](https://www.digitale-sammlungen.de/de/view/bsb11621438?page=104)
 
 **1895** — 817 mieszkańców. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
@@ -457,6 +471,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **12 IX 1900** — Leśnik Glienke ogłasza sprzedaż psa. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_213_260889/page/n5)
 
 **10 VII 1907** — Przyrodnik Römer wprowadza się do wsi. [45](https://archive.org/details/schriften484919071908phys)
+
+**27 VII 1907** — Gazeta: Römer rozwiązał wszystkie zagadki. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6V7AHI62GUVIKBCOMFCBFPWZAHLRYSE?issuepage=9)
 
 **XII 1912** — Ladwig z Międzyborza tonie w stawie młyna w Przyrzeczu. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5)
 
@@ -487,6 +503,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 V 1966** — Zapowiedź występu w Miastku. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213)
 
 **4 VIII 1966** — Na ten dzień zapowiedziano kino z ukraińskimi filmami. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200)
+
+**IX 1966** — Uczniowie wyróżnieni w konkursie przeciwpożarowym. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311)
 
 **1969** — Według gazety zaczynają się nabożeństwa greckokatolickie. Urzędnicy podawali rok 1960. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) [91](https://czasopisma.upjp2.edu.pl/textusetstudia/article/download/3998/3839)
 
@@ -1046,6 +1064,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Deutscher Reichsanzeiger, 24 X 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KAEAX7THNOSS5Q2X4WJW6CHX5FP54TAK?issuepage=1) · DE  
    S. 1: lista odznaczonych, wśród nich nauczyciel główny Baumann z Wehnershof — Odczyt ze skanu · XII 2026
+
+121. [Hallische Zeitung, 15 III 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZUOLHMZXASFUQ4ME7W7PQKGQQ4JOSM4Q?issuepage=3) · DE  
+   S. 3: 120 marek z Erfurtu dla gminy „Wehnershoff”. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Berliner Abendpost, 27 VII 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6V7AHI62GUVIKBCOMFCBFPWZAHLRYSE?issuepage=9) · DE  
+   S. 9: na liście tych, którzy rozwiązali wszystkie zagadki, „Lehrer Fritz Römer, Wehnershof”. — Odczyt ze skanu · XII 2026
+
+123. [„Głos Koszaliński”, nr 231, 27 IX 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311) · PL  
+   Młodzieżowy konkurs przeciwpożarowy. Wśród wyróżnionych uczniowie z Rudnik i Międzyborza. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
