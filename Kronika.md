@@ -216,6 +216,14 @@ Most przez Zahnefließ, dziś Czernicę, przy leśnej drodze z Czarnego. [42](h
 
 Przed wojną było tu 59 gospodarstw mniejszych niż pięć hektarów. Z samej ziemi nikt by nie wyżył, więc mężczyźni pracowali w lesie. Sadzono kartofle, żyto i owies. Niektórzy próbowali nawet szparagów. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 170 wpisów z miejscem Wehnershof w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Wehnersdorf. To 143 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 34 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Albert Schulz, Wilhelm Becker, Wilhelm Heldt, Paul Thom. Z 1915 roku: Wilhelm Berndt, Oskar Krüger, Karl Trabandt, Max Wienegge, Richard Koglin, Max Wehner, Karl Baumann, Aug. Sprafke, Max Kroll, August Sprafke, Friedrich Albert Wenzlaff, Johann Miedtke, Friedrich Hauth. Z 1916 roku: Karl Blank, Hermann Brauer, Albert Trabandt, Hermann Siedow, Otto Wehner. Z 1917 roku: Albert Völzke, Wilhelm Kaudt, August Braun, Albert Wehner. Z 1918 roku: Hermann Braun, Franz Lange, Albert Meyer, August Nitz, Hermann Pridöhl, Albert Sprafke, Otto Redeske. Z 1919 roku: Karl Rudnik. Przy nazwisku Albert Trabandt późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [80](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Trzech z nich nazywało się Wehner: Max, Otto i Albert. Czy to była rodzina, listy nie mówią. [80](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ### Luty 1945 roku
 
 25 lutego o jedenastej ruszył w tę stronę radziecki korpus pancerny. Według artykułu z 1985 roku oddział majora Sorokina zajął wieś „zdecydowanym atakiem”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Kalendarz w innej gazecie podał datę 27 lutego. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
@@ -260,7 +268,7 @@ Młodsze klasy zostały na miejscu. W ferie zimowe 2002 roku w budynku zrobio
 
 ### Dwadzieścia jeden dni
 
-Jesienią 2005 roku w wiejskiej studni wykryto arsen. Ujęcie zamknięto. „Trzeba nosić wodę do domu w miskach, wiadrach, beczkach”, mówili mieszkańcy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) Do picia gmina przysłała wodę mineralną. Przed domami stanęły beczki, a wodę do mycia i dla zwierząt wozili strażacy ochotnicy z Rzeczenicy. Jeździli także w niedziele i 1 listopada. Przez 21 dni przywieźli 180 900 litrów i przejechali 2264 kilometry, czyli mniej więcej tyle, ile do Barcelony. Żaden nie wziął za to pieniędzy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967) Potem wykopano nową studnię. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967)
+Jesienią 2005 roku w wiejskiej studni wykryto arsen. Ujęcie zamknięto. „Trzeba nosić wodę do domu w miskach, wiadrach, beczkach”, mówili mieszkańcy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) Do picia gmina przysłała wodę mineralną. Przed domami stanęły beczki, a wodę do mycia i dla zwierząt wozili strażacy ochotnicy z Rzeczenicy. Jeździli także w niedziele i 1 listopada. Przez 21 dni przywieźli 180 900 litrów i przejechali 2264 kilometry, czyli mniej więcej tyle, ile do Barcelony. Żaden nie wziął za to pieniędzy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967) Potem wykopano nową studnię. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81967)
 
 ### Wianki na rzece
 
@@ -329,6 +337,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 VIII 1900** — List gończy za robotnikiem Hinzem. [73](https://www.digitale-sammlungen.de/de/view/bsb12048432?page=303)
 
 **10 VII 1907** — Przyrodnik Römer wprowadza się do wsi. [45](https://archive.org/details/schriften484919071908phys)
+
+**1914–1919** — Listy strat z wojny. Przy 34 nazwiskach słowo „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
 
 **1 V 1927** — Trzy klasy i 92 uczniów. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
@@ -716,7 +726,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 7–8: 317 mieszkańców wsi i 421 mieszkańców sołectwa na 31 XII 2025. — Sprawdzono ze źródłem · XII 2026
 
 63. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów w latach 1796–1802: Wenershof z oznaczeniem T.O. (Theerofen, piec smolny). Serwis Mapster. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802: Wenershof z oznaczeniem T.O. (Theerofen, piec smolny). Serwis Mapster. — Odczyt ze skanu · XII 2026
 
 64. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 94 „Wehnershof”: 516 osób, 55 domów, 308 urodzonych na miejscu; w 1867 roku 518 osób. Thielengut, nr 92: 37 osób, w 1867 roku 53. — Odczyt ze skanu · XII 2026
@@ -765,6 +775,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
    S. XXXI: „Die Dorfschule zu Wehnershoff”. — Odczyt ze skanu · XII 2026
+
+80. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 170 wpisów z miejscem Wehnershof, Kreis Schlochau, 143 różne nazwiska z imieniem, 34 ze słowem „tot”. Także z przekręconą nazwą, na przykład Wehnersdorf. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
