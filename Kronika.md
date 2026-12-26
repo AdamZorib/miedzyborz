@@ -124,6 +124,10 @@ Wśród wsi, do których jeździł sąd, jest Wehnershof z dopiskiem „Forstge
 
 Inne sądy z okolicy też wyjeżdżały do wsi. W spisie z 1900 roku jednak tylko przy Międzyborzu, jednym w całej prowincji, dopisano słowo „leśny”. [74](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=16) Sądzono tu pewnie głównie kradzieże drewna. Jak często przyjeżdżał sędzia, nie wiemy.
 
+### Pieniądze z gór
+
+27 listopada 1888 roku zebrali się ewangelicy z saskich Rudaw, którzy wspierali ubogie parafie. Z zeszłoroczną resztą mieli 336 marek. Odesłali do Lipska 291. Poprosili, żeby jedna trzecia, czyli prawie sto marek, pomogła gminie w Międzyborzu. Tyle samo przeznaczyli dla Zagrzebia. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TJRPRRSI57W5HEU4MPSV4WEEK2YG763T?issuepage=2) Ile pieniędzy naprawdę doszło, nie wiemy.
+
 ### Rzeźnik przed sądem
 
 Zimą 1889 roku sąd w Chojnicach sądził szewca z Czarnego, który ukrył majątek przed wierzycielami. Wśród oskarżonych o pomoc był rzeźnik Gustav Zahrt z Międzyborza. Urzędnik z żandarmem szukał u niego pewnego dokumentu. Przyszli w nocy. Przeszukali wszystko. Rozpruli nawet pościel w kołysce jego dziecka. Nic nie znaleźli. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939)
@@ -228,6 +232,10 @@ Szkoła w pruskim wykazie, tu pod nazwą Wehnersdorf. [47](https://archive.org/
 
 Kilka lat wcześniej wieś trafiła do innej książki o przyrodzie. Zoolog Georg Rörig sprawdzał, czym żywią się ptaki drapieżne. Zajrzał do żołądków 784 myszołowów. Resztki królika znalazł tylko w trzynastu. Dwa z tych trzynastu ptaków zastrzelono tego samego dnia, 16 czerwca, właśnie w Międzyborzu. Uczony domyślał się, że kilka dni wcześniej ktoś polował tu na króliki. [76](https://archive.org/details/studienberdiewi00rrgoog/page/n78)
 
+### Dwaj z lasu
+
+Pod koniec marca 1907 roku gazeta podała, że Powszechną Odznakę Honorową dostali dwaj robotnicy leśni z Międzyborza, Raguse i Wollschläger. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IINKZBPEYC7OPNP7ACU7FAJJ7M3ZKKOF?issuepage=5) We wsi działał też związek dawnych żołnierzy. Na 4 października 1908 roku zapowiedział zebranie w sali Reddiesa. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WIMEOYK5EJJZBL7OGSDUVT4V46ECYTWW?issuepage=4)
+
 ### Kładka bez poręczy
 
 W grudniu 1912 roku gospodarz Ladwig z Międzyborza wracał wieczorem z pracy i chciał jeszcze wstąpić do młyna w Przyrzeczu. Spadł z kładki do młyńskiego stawu i utonął. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5) Więcej o tym jest w [kronice Breńska](https://adamzorib.github.io/brensk/#ladwig1912).
@@ -253,6 +261,14 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Na listach z 1914 roku: Albert Schulz, Wilhelm Becker, Wilhelm Heldt, Paul Thom. Z 1915 roku: Wilhelm Berndt, Oskar Krüger, Karl Trabandt, Max Wienegge, Richard Koglin, Max Wehner, Karl Baumann, Aug. Sprafke, Max Kroll, August Sprafke, Friedrich Albert Wenzlaff, Johann Miedtke, Friedrich Hauth. Z 1916 roku: Karl Blank, Hermann Brauer, Albert Trabandt, Hermann Siedow, Otto Wehner. Z 1917 roku: Albert Völzke, Wilhelm Kaudt, August Braun, Albert Wehner. Z 1918 roku: Hermann Braun, Franz Lange, Albert Meyer, August Nitz, Hermann Pridöhl, Albert Sprafke, Otto Redeske. Z 1919 roku: Karl Rudnik. Przy nazwisku Albert Trabandt późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. Przy nazwisku Karl Trabandt „tot” stoi w 1915 i w 1918 roku. To najpewniej dwóch ludzi. Aug. Sprafke i August Sprafke mają ten sam 61. pułk piechoty, więc to najpewniej jeden człowiek. [82](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Trzech z nich nazywało się Wehner: Max, Otto i Albert. Czy to była rodzina, listy nie mówią. [82](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+### Kasa nauczyciela i karczmarza
+
+W lutym 1920 roku powstała w Międzyborzu kasa oszczędności i pożyczek. Jej członkowie mieli też razem kupować rzeczy potrzebne w gospodarstwach. Kierował nią nauczyciel Friedrich Bahr, a rachunki prowadził karczmarz Gustav Wedel. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5IZDVYK66MJPYPDAO4JQO6YMZNOGZPOB?issuepage=44) Kasa przetrwała wielką inflację. Rozwiązano ją 5 września 1929 roku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5UZWVNHUJ47BYW3KX4GHQ75BOU3DLPCR?issuepage=18)
+
+### Umowna data
+
+Max Müller, robotnik urodzony w Międzyborzu w 1890 roku, zaginął na wojnie 7 października 1914 roku, w walce pod miejscowością Woyswily. W 1927 roku o uznanie go za zmarłego poprosił August Müller, inwalida z Witten w Zagłębiu Ruhry. Kim był dla Maxa, ogłoszenie nie mówi. W październiku sąd w [Czarnem](https://adamzorib.github.io/czarne/) wezwał go przez gazetę, żeby się zgłosił. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JMYNEEIJ7RG7GSM5D6756NKU2EDYCCNG?issuepage=5) Nie zgłosił się. 10 grudnia uznano go za zmarłego. Za dzień śmierci sąd przyjął 10 stycznia 1920 roku. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQIWYP3V4VRHKCEPFH7AYY46SGY3MZF4?issuepage=6) To data umowna. Max Müller zaginął ponad pięć lat wcześniej. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JMYNEEIJ7RG7GSM5D6756NKU2EDYCCNG?issuepage=5)
 
 ### Luty 1945 roku
 
@@ -370,6 +386,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 VIII 1888** — Robotnik Becker traci połowę renty. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690464)
 
+**27 XI 1888** — Ewangelicy z Rudaw proszą o pomoc dla gminy. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TJRPRRSI57W5HEU4MPSV4WEEK2YG763T?issuepage=2)
+
 **1 III 1889** — Rzeźnik Zahrt uniewinniony. [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940)
 
 **25 X 1889** — Zerwane zaręczyny. [31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85161)
@@ -400,7 +418,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 34 nazwiskach słowo „nie żyje”. [82](https://doi.org/10.5281/zenodo.18330751)
 
+**11 II 1920** — Powstaje kasa oszczędności i pożyczek. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5IZDVYK66MJPYPDAO4JQO6YMZNOGZPOB?issuepage=44)
+
 **1 V 1927** — Trzy klasy i 92 uczniów. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**10 XII 1927** — Sąd uznaje zaginionego Maxa Müllera za zmarłego. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQIWYP3V4VRHKCEPFH7AYY46SGY3MZF4?issuepage=6)
+
+**5 IX 1929** — Kasa zostaje rozwiązana. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5UZWVNHUJ47BYW3KX4GHQ75BOU3DLPCR?issuepage=18)
 
 **25 albo 27 II 1945** — Wieś zajmuje Armia Czerwona. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -900,6 +924,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Raport o stanie Gminy Rzeczenica za 2025 rok, oświata](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=63) · PL  
    Rok szkolny 2024/2025: w Międzyborzu działa przedszkole, dziesięcioro dzieci. Szkoły w spisie nie ma. — Sprawdzono ze źródłem · XII 2026
+
+99. [Erzgebirgischer Volksfreund, 2 XII 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TJRPRRSI57W5HEU4MPSV4WEEK2YG763T?issuepage=2) · DE  
+   S. 2: składki Towarzystwa Gustawa Adolfa i pomoc dla Międzyborza — Odczyt ze skanu · XII 2026
+
+100. [Berliner Neueste Nachrichten, 28 III 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IINKZBPEYC7OPNP7ACU7FAJJ7M3ZKKOF?issuepage=5) · DE  
+   S. 5: lista odznaczonych z dwoma robotnikami leśnymi z Międzyborza — Odczyt ze skanu · XII 2026
+
+101. [Deutsche Tageszeitung, 1 X 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WIMEOYK5EJJZBL7OGSDUVT4V46ECYTWW?issuepage=4) · DE  
+   S. 4: zapowiedź zebrania dawnych żołnierzy — Odczyt ze skanu · XII 2026
+
+102. [Deutscher Reichsanzeiger, 14 IV 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5IZDVYK66MJPYPDAO4JQO6YMZNOGZPOB?issuepage=44) · DE  
+   S. 44: wpis kasy oszczędności i pożyczek w Międzyborzu do rejestru — Odczyt ze skanu · XII 2026
+
+103. [Deutscher Reichsanzeiger, 28 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5UZWVNHUJ47BYW3KX4GHQ75BOU3DLPCR?issuepage=18) · DE  
+   S. 18: rozwiązanie kasy w Międzyborzu — Odczyt ze skanu · XII 2026
+
+104. [Deutscher Reichsanzeiger, 24 X 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JMYNEEIJ7RG7GSM5D6756NKU2EDYCCNG?issuepage=5) · DE  
+   S. 5: wezwanie sądu do zaginionego Maxa Müllera — Odczyt ze skanu · XII 2026
+
+105. [Deutscher Reichsanzeiger, 27 XII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQIWYP3V4VRHKCEPFH7AYY46SGY3MZF4?issuepage=6) · DE  
+   S. 6: uznanie Maxa Müllera za zmarłego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
