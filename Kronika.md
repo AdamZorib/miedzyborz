@@ -94,14 +94,6 @@ W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedn�
 
 6 lutego 1885 roku sąd w Czarnem skazał robotnika Andreasa Papenflußa na jeden dzień więzienia. Minęło ponad siedem miesięcy, a kary nadal nie wykonano. 24 września sąd ogłosił w urzędowej gazecie, że Papenfluß uciekł albo się ukrywa. Ostatnio przebywał w Międzyborzu. Należało go aresztować i odstawić do najbliższego więzienia. [84](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1289) Za co go skazano, ogłoszenie nie mówi.
 
-### Leśnicy z okolicy
-
-W 1886 roku do kościoła w Międzyborzu przypisano na stałe sąsiedni Thielengut, nadleśnictwo Zanderbrück i kilka leśniczówek. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271) Thielengut leżał tuż obok, po drugiej stronie rzeczki.
-
-![Leśnicy dołączają do parafii](assets/dekret1886.webp)
-
-Początek dokumentu, który podpisano 20 stycznia i 9 marca 1886 roku. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271)
-
 ### „Najuboższa w biednym powiecie”
 
 W 1882 roku władze powiatu uznały Międzybórz za najuboższą gminę całego powiatu. A powiat i tak uchodził za biedny. 707 ewangelików płaciło 267 marek podatku państwowego. Do tego dochodziły 2692 marki innych opłat: na gminę, powiat, szkołę, od ziemi i od domów. Dziesięć razy tyle. Sprawa trafiła do gazet, gdy urząd kazał zamknąć walący się kościół i zbudować nowy. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70) Kilka lat później prowincja dopłaciła do brukowania wiejskiej ulicy. [26](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84979)
@@ -109,6 +101,14 @@ W 1882 roku władze powiatu uznały Międzybórz za najuboższą gminę całeg
 ![„Najuboższa gmina”](assets/podatki1888.webp)
 
 Wiadomość o podatkach w niemieckiej gazecie dla gmin. [23](https://www.digitale-sammlungen.de/de/view/bsb11459328?page=70)
+
+### Leśnicy z okolicy
+
+W 1886 roku do kościoła w Międzyborzu przypisano na stałe sąsiedni Thielengut, nadleśnictwo Zanderbrück i kilka leśniczówek. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271) Thielengut leżał tuż obok, po drugiej stronie rzeczki.
+
+![Leśnicy dołączają do parafii](assets/dekret1886.webp)
+
+Początek dokumentu, który podpisano 20 stycznia i 9 marca 1886 roku. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271)
 
 ### Odcisk na pięcie
 
@@ -298,15 +298,15 @@ W sierpniu 2001 roku gazeta napisała o nim pod tytułem „Rezerwaty mało z
 
 Dziewiętnaście lat po wysiedleniu wieś miała najpewniej własny ukraiński zespół. Na niedzielę 8 maja 1966 roku zapowiedziano w Miastku przegląd takich zespołów z całego województwa. Zgłosiło się siedem, wśród nich teatralne, muzyczne i chóry. Gazeta wymieniła trzy miejscowości: Międzybórz, Bobolice i Biały Bór. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) Co zagrali albo zaśpiewali, nie wiemy.
 
+### Uczeń do pieców
+
+Dawna wieś pieców smolnych miała po wojnie swojego zduna. W 1966 roku Michał Waszczur szukał przez gazetę ucznia do zawodu. Wymagał siedmiu klas. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66162)
+
 ### Klub czy sklep?
 
 W czerwcu 1971 roku gazeta opisała wojnę o klub „Ruchu”. Młodzież skarżyła się, że jest zamknięty, a jeśli otwarty, to sprzedaje proszek do prania. „Nawet gołąbki w słoiku można u nas kupić. Z samych gazet nie byłoby zysku”, bronił się mąż klubowej, Piotr Markiewicz. Kierownik szkoły Jan Lipski przyznał młodym rację. Dodał jednak: „nie spotkałem się jeszcze z ani jedną propozycją pracy w klubie, która wyszłaby od młodzieży”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066)
 
 Prawie wszyscy przyjechali tu po wojnie z tych samych stron. „Swojacy”, ale „zawzięci, skłonni do sporów”, zapisała dziennikarka po rozmowie z Markiewiczami. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71066)
-
-### Uczeń do pieców
-
-Dawna wieś pieców smolnych miała po wojnie swojego zduna. W 1966 roku Michał Waszczur szukał przez gazetę ucznia do zawodu. Wymagał siedmiu klas. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66162)
 
 ## Od 1989 · „Miejscowość, która nie zginie”
 
