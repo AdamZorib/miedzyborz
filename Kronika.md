@@ -60,6 +60,10 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [79](https://w
 
 5 listopada 1831 roku urząd w Gdańsku ogłosił, kto zdał egzamin w seminarium w Malborku i może uczyć w szkołach elementarnych. Szósty na liście był Johann Gabriel Dahlke z Międzyborza. [69](https://www.digitale-sammlungen.de/de/view/bsb10694663?page=995) To pierwszy nauczyciel rodem ze wsi, którego znamy. Gdzie uczył, nie wiemy.
 
+### Dwie osoby ze 168
+
+Pod koniec 1861 roku pruska statystyka policzyła [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). [Zbór w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci) miał 168 osób. Tylko 27 z nich mieszkało w mieście. Dwie były z Międzyborza. [81](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
+
 ### Żona gospodarza pilnuje swego
 
 Friederike Trieglaff była żoną miejscowego gospodarza. Miała nad sobą kuratora, czyli ktoś inny zarządzał jej sprawami. W 1863 roku kuratelę zniesiono. 30 marca stanęła przed sądem i oświadczyła, że nie chce wspólnego majątku z mężem. [15](https://archive.org/details/pbc.gda.pl.Nr_18_1_74759)
@@ -85,6 +89,10 @@ Mniej więcej od 1858 roku działał też szynk. W 1900 roku wystawiono go na
 ### 176 dzieci w jednej klasie
 
 W 1883 roku tutejszą szkołę wpisano do wykazu przepełnionych. Miała jedną klasę i 176 uczniów. [18](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) Pomogło, choć niewiele. Cztery lata później klasy były trzy, a nauczycieli dwóch: Gustav Baumann i młody Otto Bartz. Dzieci było już dwieście. [65](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
+
+### Jeden dzień więzienia
+
+6 lutego 1885 roku sąd w Czarnem skazał robotnika Andreasa Papenflußa na jeden dzień więzienia. Minęło ponad siedem miesięcy, a kary nadal nie wykonano. 24 września sąd ogłosił w urzędowej gazecie, że Papenfluß uciekł albo się ukrywa. Ostatnio przebywał w Międzyborzu. Należało go aresztować i odstawić do najbliższego więzienia. [82](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1289) Za co go skazano, ogłoszenie nie mówi.
 
 ### Leśnicy z okolicy
 
@@ -160,6 +168,12 @@ Kilka tygodni wcześniej okradziono matkę i siostrę Theodora Freitaga. Trzyma
 
 Od 1884 roku wieś miała pocztę, a od 1887 telegraf. [19](https://www.digitale-sammlungen.de/de/view/bsb11501998?page=164) [21](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=487) W 1897 roku listonosz wychodził stąd pieszo o piątej rano, a drugi raz po południu. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_266_264807)
 
+### Gdyby padało, w gospodzie
+
+W czerwcu 1897 roku nadleśniczy Peckmann z Zanderbrück ogłosił dzierżawę trawy na leśnych łąkach. Miał ją dostać ten, kto da najwięcej. Chętni mieli przyjść w środę 23 czerwca o dziewiątej rano na łąki. Gdyby padało, licytacja miała się odbyć w gospodzie Weilego w Międzyborzu. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n7)
+
+Niektóre łąki miały własne nazwy, na przykład „Hirtenwiese”, czyli Łąka Pasterska, albo „Fischteichwiese”, łąka przy stawie rybnym. Łąki koło Thielengut nawadniano. W ogłoszeniu to „Rieselwiesen”. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n7)
+
 ### Pięćdziesiąt beczek smoły
 
 27 lipca 1897 roku w gazecie z Grudziądza ukazało się ogłoszenie. Siefert, który mieszkał poza zwartą wsią, miał na sprzedaż „50 Tonnen Theer”, pewnie pięćdziesiąt beczek smoły. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n7)
@@ -186,6 +200,16 @@ W sierpniu 1900 roku policja dostała list gończy za robotnikiem Gottliebem A
 
 Poszukiwany robotnik Hinz, urodzony w Wehnershof. Sierpień 1900 roku. [73](https://www.digitale-sammlungen.de/de/view/bsb12048432?page=303)
 
+### Brak okazji do polowania
+
+We wrześniu 1900 roku leśnik Glienke z Międzyborza sprzedawał przez gazetę dwuletnią sukę, wyżła o szorstkiej sierści. Miała dobry nos, słuchała poleceń i przynosiła zdobycz z lądu i z wody. Kosztowała 40 marek. Glienke podał też powód: „brak okazji do polowania”. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_213_260889/page/n5)
+
+![„Hühnerhündin”](assets/u_pies1900.webp)
+
+Po polsku: suka myśliwska, wyżeł. Ogłoszenie Glienkego z „Wehnershof bei Hammerstein”, czyli Międzyborza koło Czarnego. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_213_260889/page/n5)
+
+Cztery lata wcześniej leśnik Glienke sprzedawał innego wyżła w [Rudnikach](https://adamzorib.github.io/rudniki/). Pisał, że nie ma okazji go szkolić. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_205_257768/page/n9) W 1897 roku leśnik Glienke spod [Koczały](https://adamzorib.github.io/koczala/) też sprzedawał wyżła, także z braku okazji do polowania. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_172_264657/page/n6) To najpewniej ten sam człowiek. Imienia gazeta nigdy nie podała.
+
 ### Szczyt i spadek
 
 W 1895 roku mieszkało tu 817 osób, najwięcej ze wszystkich spisów. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) W 1910 roku było ich już tylko 675. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1927 roku do szkoły chodziło 92 dzieci. Miały już trzy klasy i dwóch nauczycieli. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
@@ -203,6 +227,12 @@ Szkoła w pruskim wykazie, tu pod nazwą Wehnersdorf. [47](https://archive.org/
 10 lipca 1907 roku wprowadził się tu na jakiś czas przyrodnik Fritz Römer. Stąd wychodził w okoliczne lasy i spisywał rośliny. Zajrzał też na wiejską ulicę. Zanotował na niej dwa gatunki przetacznika, a przy polach żyta obcą trawę, która się tu zadomowiła. [45](https://archive.org/details/schriften484919071908phys)
 
 Kilka lat wcześniej wieś trafiła do innej książki o przyrodzie. Zoolog Georg Rörig sprawdzał, czym żywią się ptaki drapieżne. Zajrzał do żołądków 784 myszołowów. Resztki królika znalazł tylko w trzynastu. Dwa z tych trzynastu ptaków zastrzelono tego samego dnia, 16 czerwca, właśnie w Międzyborzu. Uczony domyślał się, że kilka dni wcześniej ktoś polował tu na króliki. [74](https://archive.org/details/studienberdiewi00rrgoog/page/n78)
+
+### Kładka bez poręczy
+
+W grudniu 1912 roku gospodarz Ladwig z Międzyborza wracał wieczorem z pracy i chciał jeszcze wstąpić do młyna w Przyrzeczu. Spadł z kładki do młyńskiego stawu i utonął. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5) Więcej o tym jest w [kronice Breńska](https://adamzorib.github.io/brensk/#ladwig1912).
+
+Gazeta napisała „Wehnersdorf”. Tak samo nazwano wieś w wykazie szkół z 1927 roku. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) Wiadomość przyszła z Czarnego, a młyn Matza był niedaleko. Chodzi więc najpewniej o Międzybórz.
 
 ### Most z betonu
 
@@ -298,6 +328,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1833** — Dzwon od „drobnych gospodarzy”. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
+**koniec 1861** — Dwie osoby ze wsi należą do zboru baptystów w Czarnem. [81](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
+
 **30 III 1863** — Friederike Trieglaff nie chce wspólnego majątku z mężem. [15](https://archive.org/details/pbc.gda.pl.Nr_18_1_74759)
 
 **1863** — Narzuta, haft i dwie świece. [13](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=79)
@@ -309,6 +341,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1884** — Wieś ma pocztę. [19](https://www.digitale-sammlungen.de/de/view/bsb11501998?page=164)
 
 **1884** — Sąd leśny zjeżdża do Thielengut. [71](https://www.digitale-sammlungen.de/de/view/bsb11634420?page=417)
+
+**24 IX 1885** — Sąd szuka robotnika skazanego na jeden dzień więzienia. [82](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1289)
 
 **9 III 1886** — Leśnicy z okolicy należą na stałe do tutejszego kościoła. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271)
 
@@ -324,6 +358,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1895** — 817 mieszkańców. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
+**23 VI 1897** — Zapowiedziana dzierżawa trawy na leśnych łąkach. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n7)
+
 **27 VII 1897** — Siefert sprzedaje pięćdziesiąt beczek smoły. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n7)
 
 **VII 1898** — Nauczyciel Baumann mówi, jak służyć wsi. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221)
@@ -336,7 +372,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 VIII 1900** — List gończy za robotnikiem Hinzem. [73](https://www.digitale-sammlungen.de/de/view/bsb12048432?page=303)
 
+**12 IX 1900** — Leśnik Glienke ogłasza sprzedaż psa. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_213_260889/page/n5)
+
 **10 VII 1907** — Przyrodnik Römer wprowadza się do wsi. [45](https://archive.org/details/schriften484919071908phys)
+
+**XII 1912** — Ladwig z Międzyborza tonie w stawie młyna w Przyrzeczu. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 34 nazwiskach słowo „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
 
@@ -778,6 +818,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 170 wpisów z miejscem Wehnershof, Kreis Schlochau, 143 różne nazwiska z imieniem, 34 ze słowem „tot”. Także z przekręconą nazwą, na przykład Wehnersdorf. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+81. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
+   S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym 2 w Wehnershof — Odczyt ze skanu · XII 2026
+
+82. [Öffentlicher Anzeiger, dodatek do dziennika urzędowego w Kwidzynie, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1289) · DE  
+   Nr 21: sąd w Czarnem szuka robotnika Andreasa Papenflußa. Ogłoszenie z 24 września 1885 roku. — Odczyt ze skanu · XII 2026
+
+83. [Der Gesellige (Grudziądz), nr 139, 17 VI 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_139_264511/page/n7) · DE  
+   Ogłoszenie nr 4316: nadleśniczy Peckmann z Zanderbrück wydzierżawia trawę na łąkach — Odczyt ze skanu · XII 2026
+
+84. [Der Gesellige (Grudziądz), nr 213, 12 IX 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_213_260889/page/n5) · DE  
+   Ogłoszenie nr 8964: Glienke z Wehnershof sprzedaje sukę myśliwską — Odczyt ze skanu · XII 2026
+
+85. [Der Gesellige (Grudziądz), nr 172, 25 VII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_172_264657/page/n6) · DE  
+   Ogłoszenie nr 9900: Glienke, królewski pomocnik leśny w Schwanenbruch koło Koczały, sprzedaje wyżła — Odczyt ze skanu · XII 2026
+
+86. [Der Gesellige (Grudziądz), nr 205, 1 IX 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_205_257768/page/n9) · DE  
+   Ogłoszenie nr 9441: Glienke z Eisenhammer, czyli z Rudnik, sprzedaje wyżła — Odczyt ze skanu · XII 2026
+
+87. [„Die Presse”, Toruń, nr 299, XII 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_299_166798/page/n5) · DE  
+   Wiadomość z Czarnego z 17 grudnia: Ladwig z Wehnersdorf utonął w stawie młyna Matza w Zimmermühle — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
