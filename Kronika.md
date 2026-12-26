@@ -140,7 +140,7 @@ W marcu 1890 roku postanowili pomóc też ewangelicy z Erfurtu. Przeznaczyli 
 
 ### Rzeźnik przed sądem
 
-Zimą 1889 roku sąd w Chojnicach sądził Louisa Böhma, szewca z Czarnego, który ukrył majątek przed wierzycielami. Wśród oskarżonych o pomoc był rzeźnik Gustav Zahrt z Międzyborza. Urzędnik z żandarmem szukał u niego pewnego dokumentu. Przyszli w nocy. Przeszukali wszystko. Rozpruli nawet pościel w kołysce jego dziecka. Nic nie znaleźli. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939)
+Zimą 1889 roku sąd w Chojnicach sądził [Louisa Böhma, szewca z Czarnego](https://adamzorib.github.io/czarne/miasto/#bohm1889), który ukrył majątek przed wierzycielami. Wśród oskarżonych o pomoc był rzeźnik Gustav Zahrt z Międzyborza. Urzędnik z żandarmem szukał u niego pewnego dokumentu. Przyszli w nocy. Przeszukali wszystko. Rozpruli nawet pościel w kołysce jego dziecka. Nic nie znaleźli. [27](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84932) [29](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84939)
 
 Szewc pisał do Zahrta tajne liściki z więzienia. Straż je przejęła. 1 marca późnym wieczorem zapadł wyrok. Szewc dostał prawie trzy lata ciężkiego więzienia. Zahrta uniewinniono. [28](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84938) [30](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84940)
 
