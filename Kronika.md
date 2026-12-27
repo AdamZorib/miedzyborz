@@ -146,6 +146,10 @@ Szewc pisał do Zahrta tajne liściki z więzienia. Straż je przejęła. 1 mar
 
 „Moje zaręczyny z panem Herrmannem Altmannem z Wehnershof uważam niniejszym za zerwane”. Ernestine Goldemann podpisała to w Chojnicach 25 października 1889 roku i oddała do gazety. [31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85161) O powodach nie napisała ani słowa.
 
+### Co ósmy na saksy
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Międzyborza jeździło 98 osób na 774 mieszkańców, czyli co ósma. Na liście wsi powiatu to trzecie miejsce. [124](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Autor zauważył, że najwięcej ludzi wyjeżdżało z gmin, w których ziemia dawała mało. [124](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ## 1892–1945 · Wieża, która się chwiała
 
 ### Stary kościół się sypie
@@ -1053,6 +1057,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [„Głos Koszaliński”, nr 231, 27 IX 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66311) · PL  
    Młodzieżowy konkurs przeciwpożarowy. Wśród wyróżnionych uczniowie z Rudnik i Międzyborza. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Wehnersdorf, tak wydrukowano nazwę Wehnershof, 774 mieszkańców, 98 wyjeżdżających, 12,6 procent. O biednych i zamożnych gminach s. 130. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
