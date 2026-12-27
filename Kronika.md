@@ -64,6 +64,14 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [81](https://w
 
 Pod koniec 1861 roku pruska statystyka policzyła [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). [Zbór w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci) miał 168 osób. Tylko 27 z nich mieszkało w mieście. Dwie były z Międzyborza. [83](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
 
+### Wilk dla muzeum w Berlinie
+
+Zimą 1862 roku, najpewniej pod koniec stycznia, w lasach nadleśnictwa Zanderbrück zastrzelono wilka. Był bardzo stary i bardzo silny. Po wypatroszeniu ważył 85 funtów, czyli ponad czterdzieści kilogramów. Przekazano go muzeum zoologicznemu w Berlinie. W tym samym tygodniu przyszła odwilż z deszczem i wiatrem i nie dało się już jeździć saniami. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81572634/page/n1) Kto strzelał i w którym miejscu, gazeta nie podała. Siedziba nadleśnictwa była w dzisiejszym Sporyszu, niedaleko Międzyborza. [1](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) W 1886 roku przypisano je do tutejszego kościoła. [20](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=271)
+
+![Wilk z nadleśnictwa Zanderbrück](assets/u_wilk1862.webp)
+
+Wiadomość z 7 lutego 1862 roku. W czwartym wierszu jest waga: 85 funtów. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81572634/page/n1)
+
 ### Osobny majątek i licytacja zagrody
 
 Friederike Trieglaff była żoną miejscowego gospodarza. Miała nad sobą kuratora, czyli ktoś inny zarządzał jej sprawami. W 1863 roku kuratelę zniesiono. 30 marca stanęła przed sądem i oświadczyła, że nie chce wspólnego majątku z mężem. [15](https://archive.org/details/pbc.gda.pl.Nr_18_1_74759)
@@ -427,6 +435,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1833** — Dzwon od „drobnych gospodarzy”. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/miedzyborz.html)
 
 **koniec 1861** — Dwie osoby ze wsi należą do zboru baptystów w Czarnem. [83](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
+
+**I 1862** — W nadleśnictwie Zanderbrück zastrzelono starego wilka, najpewniej w styczniu. [125](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81572634/page/n1)
 
 **30 III 1863** — Friederike Trieglaff nie chce wspólnego majątku z mężem. [15](https://archive.org/details/pbc.gda.pl.Nr_18_1_74759)
 
@@ -1061,6 +1071,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 124. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Wehnersdorf, tak wydrukowano nazwę Wehnershof, 774 mieszkańców, 98 wyjeżdżających, 12,6 procent. O biednych i zamożnych gminach s. 130. — Odczyt ze skanu · XII 2026
 
+125. [„Danziger Zeitung”, nr 1157, 7 II 1862, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81572634/page/n1) · DE  
+   Wiadomość „znad granicy Prus Zachodnich i Pomorza”: wilk z nadleśnictwa Zanderbrück i zimowy handel chłopów z okręgu Baldenburg. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Opracowania podają różne daty powstania wsi. Najstarszy zapis, który sami przeczytaliśmy, pochodzi z 1710 roku. Zapisu z 1664 roku nie widzieliśmy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Opracowania podają różne daty powstania wsi. Najstarszy zapis, który sami przeczytaliśmy, pochodzi z 1710 roku. Zapisu z 1664 roku nie widzieliśmy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Międzyborza, w: Ziemia Czarne, https://adamzorib.github.io/miedzyborz/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
